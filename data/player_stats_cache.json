@@ -3958,5 +3958,32 @@
     "ast_per_min": 0.0244,
     "minutes_cap": null,
     "has_real_stats": true
+  },
+  "5144126": {
+    "date": "2026-12-01",
+    "avg_minutes": 8.1,
+    "pts_per_min": 0.358,
+    "reb_per_min": 0.1111,
+    "ast_per_min": 0.037,
+    "minutes_cap": null,
+    "has_real_stats": true
+  },
+  "4433629": {
+    "date": "2026-12-01",
+    "avg_minutes": 11.0,
+    "pts_per_min": 0.3364,
+    "reb_per_min": 0.0727,
+    "ast_per_min": 0.2273,
+    "minutes_cap": null,
+    "has_real_stats": true
+  },
+  "5105592": {
+    "date": "2026-12-01",
+    "avg_minutes": 8.0,
+    "pts_per_min": 0.75,
+    "reb_per_min": 0.1625,
+    "ast_per_min": 0.0375,
+    "minutes_cap": null,
+    "has_real_stats": true
   }
 }
