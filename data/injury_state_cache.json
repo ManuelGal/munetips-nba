@@ -613,8 +613,8 @@
     "last_out_date": "2026-11-19"
   },
   "dominick barlow": {
-    "status": "ACTIVE",
-    "last_out_date": "2026-11-29"
+    "status": "OUT",
+    "last_out_date": "2026-12-02"
   },
   "adem bona": {
     "status": "ACTIVE",
@@ -637,8 +637,8 @@
     "last_out_date": null
   },
   "joel embiid": {
-    "status": "ACTIVE",
-    "last_out_date": "2026-11-29"
+    "status": "OUT",
+    "last_out_date": "2026-12-02"
   },
   "tacko fall": {
     "status": "ACTIVE",
@@ -649,7 +649,7 @@
     "last_out_date": "2026-12-02"
   },
   "lebron james": {
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "last_out_date": "2026-11-29"
   },
   "caleb love": {
@@ -837,7 +837,7 @@
     "last_out_date": null
   },
   "zach edey": {
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "last_out_date": "2026-12-02"
   },
   "jerami grant": {
@@ -1042,7 +1042,7 @@
     "last_out_date": null
   },
   "scottie barnes": {
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "last_out_date": "2026-11-19"
   },
   "rj barrett": {
@@ -1082,16 +1082,16 @@
     "last_out_date": null
   },
   "collin murray boyles": {
-    "status": "ACTIVE",
-    "last_out_date": "2026-11-21"
+    "status": "OUT",
+    "last_out_date": "2026-12-02"
   },
   "jakob poeltl": {
     "status": "ACTIVE",
     "last_out_date": null
   },
   "immanuel quickley": {
-    "status": "ACTIVE",
-    "last_out_date": null
+    "status": "OUT",
+    "last_out_date": "2026-12-02"
   },
   "jamal shead": {
     "status": "ACTIVE",
@@ -1542,8 +1542,8 @@
     "last_out_date": "2026-11-29"
   },
   "tj mcconnell": {
-    "status": "ACTIVE",
-    "last_out_date": "2026-11-28"
+    "status": "OUT",
+    "last_out_date": "2026-12-02"
   },
   "larry nance": {
     "status": "ACTIVE",
