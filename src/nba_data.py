@@ -201,6 +201,104 @@ def _extraer_tope_minutos_de_texto(texto: str) -> Optional[float]:
     return None
 
 
+def _es_nota_rotowire_vigente(rotowire: dict, max_dias: int = 4) -> bool:
+    """
+    Evita reutilizar notas viejas de Rotowire (ej. restricción de minutos de hace 10 días
+    cuando el jugador ya superó su regreso) verificando la fecha de publicación si está presente.
+    """
+    if not isinstance(rotowire, dict):
+        return False
+    raw_dt = rotowire.get("published") or rotowire.get("lastModified") or rotowire.get("date")
+    if not raw_dt:
+        return True
+    try:
+        dt_pub = datetime.fromisoformat(str(raw_dt).replace("Z", "+00:00"))
+        if dt_pub.tzinfo is None:
+            dt_pub = dt_pub.replace(tzinfo=timezone.utc)
+        edad_dias = (datetime.now(timezone.utc) - dt_pub).total_seconds() / 86400.0
+        return edad_dias <= float(max_dias)
+    except Exception:
+        return True
+
+
+def _extraer_forma_reciente_l10(data: dict) -> Optional[tuple[float, float, float, float]]:
+    """
+    Extrae el promedio real de los últimos juegos disputados (hasta L10) desde el bloque
+    `gameLog` de ESPN Overview API para capturar cambios recientes de rol/minutos.
+    Devuelve (l10_min, l10_pts_pm, l10_reb_pm, l10_ast_pm) o None si hay < 3 juegos válidos.
+    """
+    gl = data.get("gameLog", {})
+    if not isinstance(gl, dict):
+        return None
+    gl_stats = gl.get("statistics", [])
+    if not isinstance(gl_stats, list) or not gl_stats:
+        return None
+    bloque = gl_stats[0] if isinstance(gl_stats[0], dict) else {}
+    gl_names = [str(n).upper() for n in (bloque.get("names") or gl.get("names") or [])]
+    gl_labels = [str(n).upper() for n in (bloque.get("labels") or gl.get("labels") or [])]
+    eventos = bloque.get("events", [])
+    if not isinstance(eventos, list) or not eventos:
+        return None
+
+    claves = gl_labels if gl_labels else gl_names
+    if not claves:
+        return None
+
+    mins_list: list[float] = []
+    pts_list: list[float] = []
+    reb_list: list[float] = []
+    ast_list: list[float] = []
+
+    for ev in eventos[:10]:
+        vals = ev.get("stats", []) if isinstance(ev, dict) else []
+        if not vals or len(vals) != len(claves):
+            continue
+        m_ev = {k: v for k, v in zip(claves, vals)}
+        m_val = _safe_float(m_ev.get("MIN") or m_ev.get("AVGMINUTES"), 0.0)
+        if m_val < 8.0:
+            continue
+        mins_list.append(m_val)
+        pts_list.append(_safe_float(m_ev.get("PTS") or m_ev.get("AVGPOINTS"), 0.0))
+        reb_list.append(_safe_float(m_ev.get("REB") or m_ev.get("AVGREBOUNDS"), 0.0))
+        ast_list.append(_safe_float(m_ev.get("AST") or m_ev.get("AVGASSISTS"), 0.0))
+
+    if len(mins_list) < 3:
+        return None
+
+    tot_min = sum(mins_list)
+    if tot_min <= 0:
+        return None
+    avg_min_l10 = tot_min / len(mins_list)
+    return (
+        round(avg_min_l10, 2),
+        round(sum(pts_list) / tot_min, 4),
+        round(sum(reb_list) / tot_min, 4),
+        round(sum(ast_list) / tot_min, 4),
+    )
+
+
+def _combinar_temporada_y_forma_reciente(
+    season_tuple: tuple[float, float, float, float],
+    l10_tuple: Optional[tuple[float, float, float, float]],
+    peso_l10: float = 0.65,
+) -> tuple[float, float, float, float]:
+    """
+    Combina el promedio de temporada con la forma reciente L10 (65% L10 / 35% Temporada)
+    para evitar sesgos por roles antiguos de inicio de temporada.
+    """
+    if not l10_tuple:
+        return season_tuple
+    w = min(0.85, max(0.0, peso_l10))
+    s_min, s_pts, s_reb, s_ast = season_tuple
+    r_min, r_pts, r_reb, r_ast = l10_tuple
+    return (
+        round((w * r_min) + ((1.0 - w) * s_min), 2),
+        round((w * r_pts) + ((1.0 - w) * s_pts), 4),
+        round((w * r_reb) + ((1.0 - w) * s_reb), 4),
+        round((w * r_ast) + ((1.0 - w) * s_ast), 4),
+    )
+
+
 def obtener_estadisticas_reales_jugador(
     player_id: str,
     pos_abbr: str,
@@ -210,7 +308,7 @@ def obtener_estadisticas_reales_jugador(
 ) -> tuple[float, float, float, float, Optional[float], bool]:
     """
     Consulta el endpoint público `athletes/{id}/overview` de ESPN para obtener los promedios
-    reales de la temporada actual (MIN, PTS, REB, AST) y calcular tasas empíricas por minuto.
+    reales de la temporada actual + forma reciente L10 (65/35) y calcular tasas empíricas por minuto.
     Usa caché en disco por día para evitar llamadas redundantes.
     """
     hoy_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
@@ -261,7 +359,7 @@ def obtener_estadisticas_reales_jugador(
 
         min_cap = None
         rotowire = data.get("rotowire", {})
-        if isinstance(rotowire, dict):
+        if isinstance(rotowire, dict) and _es_nota_rotowire_vigente(rotowire, max_dias=4):
             story = (rotowire.get("story") or "") + " " + (rotowire.get("headline") or "")
             min_cap = _extraer_tope_minutos_de_texto(story)
 
@@ -279,19 +377,26 @@ def obtener_estadisticas_reales_jugador(
             avg_ast = _safe_float(mapa.get("AST") or mapa.get("AVGASSISTS"), 0.0)
 
             if gp >= 1 and avg_min >= 8.0:
-                pts_pm = round(avg_pts / avg_min, 4)
-                reb_pm = round(avg_reb / avg_min, 4)
-                ast_pm = round(avg_ast / avg_min, 4)
+                season_tuple = (
+                    round(avg_min, 2),
+                    round(avg_pts / avg_min, 4),
+                    round(avg_reb / avg_min, 4),
+                    round(avg_ast / avg_min, 4),
+                )
+                l10_tuple = _extraer_forma_reciente_l10(data)
+                final_min, pts_pm, reb_pm, ast_pm = _combinar_temporada_y_forma_reciente(
+                    season_tuple, l10_tuple, peso_l10=0.65
+                )
                 cache_stats[player_id] = {
                     "date": hoy_str,
-                    "avg_minutes": round(avg_min, 2),
+                    "avg_minutes": final_min,
                     "pts_per_min": pts_pm,
                     "reb_per_min": reb_pm,
                     "ast_per_min": ast_pm,
                     "minutes_cap": min_cap,
                     "has_real_stats": True,
                 }
-                return round(avg_min, 2), pts_pm, reb_pm, ast_pm, min_cap, True
+                return final_min, pts_pm, reb_pm, ast_pm, min_cap, True
     except Exception:
         pass
 

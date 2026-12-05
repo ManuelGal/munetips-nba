@@ -521,6 +521,65 @@ def calcular_stake_playdoit(
     return max(config.MIN_STAKE_MXN, monto_redondeado)
 
 
+def _calcular_multiplicador_catalizador_breaking(inp: PlayerProjectionInput) -> float:
+    """
+    Calcula el multiplicador de proyección atribuible EXCLUSIVAMENTE a catalizadores
+    de última hora aún no descontados por completo en el consenso Sharp:
+      1. Bajas recién confirmadas en esta ventana (`is_newly_out == True`).
+      2. Restricción médica explícita de minutos (`minutes_cap_news < base_minutes`).
+    NUNCA incluye el descuento por Blowout (Spread) ni el ritmo (Pace), ya que esa
+    información pública ya está integrada en `sharp_implied_lambda` (evita doble conteo).
+    """
+    min_base = max(8.0, float(inp.base_minutes))
+    lista_bajas = list(inp.teammates_out) if inp.teammates_out else []
+    if not lista_bajas and inp.teammate_out_name and inp.teammate_out_minutes >= 20.0:
+        lista_bajas.append(
+            TeammateOutInfo(
+                player_name=inp.teammate_out_name,
+                position=inp.position,
+                avg_minutes=inp.teammate_out_minutes,
+                is_newly_out=inp.is_breaking_injury,
+            )
+        )
+
+    total_extra_min = 0.0
+    total_boost_tasa = 0.0
+    for b in lista_bajas:
+        b_min = float(getattr(b, "avg_minutes", 0.0) or 0.0)
+        if b_min < 20.0 or not bool(getattr(b, "is_newly_out", False)):
+            continue
+        b_pos = getattr(b, "position", inp.position)
+        b_reb = float(getattr(b, "reb_per_min", 0.18) or 0.18)
+        b_ast = float(getattr(b, "ast_per_min", 0.12) or 0.12)
+        ex_m, ex_boost = _calcular_sinergia_posicional(
+            pos_jugador=inp.position,
+            es_titular=inp.is_starter,
+            market_type=inp.market_type,
+            baja_pos=b_pos,
+            baja_min=b_min,
+            baja_reb_pm=b_reb,
+            baja_ast_pm=b_ast,
+        )
+        total_extra_min += ex_m
+        total_boost_tasa += ex_boost
+
+    tope_extra_min = 4.5 if not inp.is_starter else 2.5
+    total_extra_min = min(tope_extra_min, total_extra_min)
+    total_boost_tasa = min(0.08, total_boost_tasa)
+
+    minutos_breaking = min_base + total_extra_min
+    factor_uso = 1.0 + total_boost_tasa
+    if (total_extra_min > 0.2 or total_boost_tasa > 0.01) and inp.usage_boost_factor > factor_uso and not inp.teammates_out:
+        factor_uso = min(1.15, inp.usage_boost_factor)
+
+    if inp.minutes_cap_news is not None and inp.minutes_cap_news > 0:
+        if minutos_breaking > inp.minutes_cap_news:
+            minutos_breaking = float(inp.minutes_cap_news)
+
+    minutos_breaking = max(8.0, min(38.5, minutos_breaking))
+    return round((minutos_breaking / min_base) * factor_uso, 4)
+
+
 def evaluar_oportunidad_prop(
     inp: PlayerProjectionInput,
     playdoit_line: float,
@@ -533,7 +592,7 @@ def evaluar_oportunidad_prop(
     if inp.is_two_way_contract or playdoit_over_odds is None or playdoit_under_odds is None:
         return None
 
-    # 1. Proyección estadística independiente (basada en tasas reales de temporada + sinergia posicional + spread)
+    # 1. Proyección estadística independiente (tasas reales L10/temporada + sinergia + spread)
     proj_min, raw_proj_lambda, notas = proyectar_minutos_y_media(inp)
 
     # 2. Probabilidad justa del consenso Sharp sin vig (Power Method) ajustada a la línea objetivo
@@ -542,11 +601,27 @@ def evaluar_oportunidad_prop(
         sharp_base_over, sharp_line, inp.market_type
     )
 
-    # 2.1 Empirical Bayes Shrinkage: anclar la base empírica (40%) a la media implícita Sharp (60%)
-    #     y aplicar únicamente sobre esa base anclada el multiplicador neto del catalizador de hoy (M_cat)
-    base_emp_lambda = max(0.5, inp.base_minutes * inp.rate_per_minute)
-    m_cat = raw_proj_lambda / base_emp_lambda
-    proj_lambda = round(((0.60 * sharp_implied_lambda) + (0.40 * base_emp_lambda)) * m_cat, 3)
+    tiene_baja_reciente = bool(
+        any(getattr(b, "is_newly_out", False) for b in (inp.teammates_out or []))
+        or (not inp.teammates_out and inp.is_breaking_injury and bool(inp.teammate_out_name))
+    )
+    tiene_tope_minutos = bool(
+        inp.minutes_cap_news is not None
+        and inp.minutes_cap_news > 0
+        and inp.minutes_cap_news < inp.base_minutes
+    )
+
+    # 2.1 Empirical Bayes Shrinkage v3.0 (SIN doble conteo de Blowout/Pace sobre Sharp):
+    #     - `sharp_implied_lambda` ya incluye el spread (blowout), el ritmo (pace) y lesiones previas.
+    #     - Solo aplicamos a la media Sharp el multiplicador de noticias genuinamente nuevas (`m_breaking`).
+    #     - La proyección empírica completa entra con peso acotado (30% con catalizador, 20% sin catalizador).
+    m_breaking = _calcular_multiplicador_catalizador_breaking(inp)
+    sharp_adjusted_lambda = max(0.5, sharp_implied_lambda * m_breaking)
+    peso_emp_lambda = 0.30 if (tiene_baja_reciente or tiene_tope_minutos) else 0.20
+    proj_lambda = round(
+        ((1.0 - peso_emp_lambda) * sharp_adjusted_lambda) + (peso_emp_lambda * raw_proj_lambda),
+        3,
+    )
 
     raw_model_over, raw_model_under = calcular_probabilidad_linea(
         proj_lambda, playdoit_line, inp.market_type
@@ -563,26 +638,19 @@ def evaluar_oportunidad_prop(
         raw_sharp_over, raw_sharp_under
     )
 
-    tiene_baja_reciente = bool(
-        any(getattr(b, "is_newly_out", False) for b in (inp.teammates_out or []))
-        or (not inp.teammates_out and inp.is_breaking_injury)
-    )
-    peso_modelo = 0.55 if (tiene_baja_reciente or inp.minutes_cap_news) else 0.45
+    peso_modelo = 0.55 if (tiene_baja_reciente or tiene_tope_minutos) else 0.35
 
     blended_win_over = (peso_modelo * model_win_over) + ((1.0 - peso_modelo) * sharp_win_over)
     blended_void_over = (peso_modelo * model_void_over) + ((1.0 - peso_modelo) * sharp_void_over)
     blended_win_under = (peso_modelo * model_win_under) + ((1.0 - peso_modelo) * sharp_win_under)
 
-    # Regla de Horario (Mañana/Apertura vs. Tarde/Pre-Tipoff):
-    # - En la Ventana de Apertura (7:00 AM a 3:59 PM CDMX = 13:00 a 21:59 UTC, absorbiendo retrasos
-    #   de cola en GitHub Actions del cron de las 17:15 UTC): se cazan aperturas con valor.
-    # - En la Tarde/Noche (a partir de las 4:00 PM CDMX = 22:00+ UTC): el mercado ya ajustó aperturas;
-    #   SOLO se dispara si hay una baja recién confirmada (tiene_baja_reciente), tope de minutos nuevo,
-    #   o línea atrasada >= 0.5 pts.
+    # Regla de Horario + Ventaja Real v3.0:
+    # - Si hay desfase real de línea (>= 0.5 pts vs Sharp) o catalizador breaking, opera en cualquier ventana.
+    # - Sin desfase de línea y sin catalizador breaking, el guardrail v3.0 exigirá Sharp EV puro >= +1.5%.
     hora_utc = datetime.now(timezone.utc).hour
     es_ventana_manana = 13 <= hora_utc <= 21
     hay_desfase_de_linea = abs(sharp_line - playdoit_line) >= 0.5
-    hay_catalizador_nuevo = bool(tiene_baja_reciente or inp.minutes_cap_news)
+    hay_catalizador_nuevo = bool(tiene_baja_reciente or tiene_tope_minutos)
 
     if not es_ventana_manana and not (hay_desfase_de_linea or hay_catalizador_nuevo):
         return None
@@ -593,6 +661,7 @@ def evaluar_oportunidad_prop(
             playdoit_under_odds,
             model_win_under,
             sharp_win_under,
+            raw_sharp_under,
             blended_win_under,
             0.0,
             config.MIN_EV_UNDER,
@@ -602,6 +671,7 @@ def evaluar_oportunidad_prop(
             playdoit_over_odds,
             model_win_over,
             sharp_win_over,
+            raw_sharp_over,
             blended_win_over,
             blended_void_over,
             config.MIN_EV_OVER,
@@ -610,30 +680,43 @@ def evaluar_oportunidad_prop(
 
     mejor_resultado: Optional[PropEvaluationResult] = None
 
-    for side, odds, m_prob, s_prob, b_win_prob, b_void_prob, min_ev_req in candidatos:
+    for side, odds, m_prob, s_prob, s_raw_prob, b_win_prob, b_void_prob, min_ev_req in candidatos:
         if odds < config.MIN_PLAYDOIT_ODDS_DECIMAL or odds > config.MAX_PLAYDOIT_ODDS_DECIMAL:
             continue
+
+        sin_ventaja_linea = abs(playdoit_line - sharp_line) < 0.05
+        sharp_ev_puro = (s_raw_prob * odds) - 1.0
 
         if side == "OVER":
             if playdoit_line > sharp_line:
                 continue
-            # Guardrail anti-sobreproyección en OVER cuando no hay ventaja de línea vs Sharp
-            if abs(playdoit_line - sharp_line) < 0.05 and (
-                sharp_base_over < 0.485 or proj_lambda > 1.22 * sharp_line
-            ):
+            if sin_ventaja_linea:
+                # Guardrail v3.0: sin ventaja de línea, exigir catalizador alcista real o ventaja pura de cuota vs Sharp
+                if not tiene_baja_reciente and sharp_ev_puro < 0.015:
+                    continue
+                if tiene_tope_minutos and sharp_ev_puro < 0.015:
+                    continue
+                if sharp_base_over < 0.485 or proj_lambda > 1.22 * sharp_line:
+                    continue
+
+        if side == "UNDER":
+            if playdoit_line < sharp_line:
                 continue
-        if side == "UNDER" and playdoit_line < sharp_line:
-            continue
+            if sin_ventaja_linea:
+                # Guardrail v3.0 anti-drop en UNDER:
+                # En línea idéntica a FanDuel/Pinnacle (donde el spread/blowout ya está descontado),
+                # NO apostar UNDER a ciegas con Sharp EV negativo. Exigir restricción médica explícita
+                # (`tiene_tope_minutos`) o ventaja real de cuota sobre Sharp (`sharp_ev_puro >= +1.5%`).
+                if not tiene_tope_minutos and sharp_ev_puro < 0.015:
+                    continue
 
         ev = calcular_ev_real_playdoit(side, b_win_prob, b_void_prob, odds)
         if ev < min_ev_req:
             continue
 
         has_catalyst = bool(
-            tiene_baja_reciente
-            or inp.minutes_cap_news
-            or (inp.teammates_out and len(inp.teammates_out) > 0)
-            or inp.teammate_out_name
+            (side == "OVER" and tiene_baja_reciente)
+            or (side == "UNDER" and tiene_tope_minutos)
         )
         prob_efectiva_mostrar = b_win_prob / max(0.01, 1.0 - b_void_prob)
         score = calcular_score_1_a_10(

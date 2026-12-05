@@ -25,8 +25,17 @@ from src.model_poisson import (
 )
 
 
-SHARP_PRIORITY_BOOKS = ("fanduel", "pinnacle", "draftkings", "betonlineag", "lowvig")
-ALL_US_TRACKED_BOOKS = SHARP_PRIORITY_BOOKS
+SHARP_PRIORITY_BOOKS = ("pinnacle", "fanduel", "draftkings", "betonlineag", "lowvig")
+RECREATIONAL_PROXY_BOOKS = (
+    "betmgm",
+    "williamhill_us",
+    "espnbet",
+    "betrivers",
+    "bovada",
+    "hardrockbet",
+    "fanatics",
+)
+ALL_US_TRACKED_BOOKS = SHARP_PRIORITY_BOOKS + RECREATIONAL_PROXY_BOOKS
 
 
 def _get_json(url: str) -> tuple[object, dict]:
@@ -362,33 +371,53 @@ def _procesar_libro_evento(
         if not books_dict:
             continue
 
-        # 1. Determinar Ancla Sharp (exclusivamente de casas Sharp: FanDuel -> Pinnacle -> DraftKings)
-        sharp_tuple = None
-        for sk in SHARP_PRIORITY_BOOKS:
-            if sk in books_dict:
-                sharp_tuple = books_dict[sk]
-                break
-        if sharp_tuple is None:
+        # 1. Determinar Ancla Sharp (exclusivamente de casas Sharp: Pinnacle -> FanDuel -> DraftKings)
+        sharp_books_present = [
+            books_dict[sk] for sk in SHARP_PRIORITY_BOOKS if sk in books_dict
+        ]
+        if not sharp_books_present:
             continue
 
-        sharp_line, sharp_ov, sharp_un = sharp_tuple
+        sharp_line = sharp_books_present[0][0]
+        misma_linea_sharp_books = [
+            vals for vals in sharp_books_present if abs(vals[0] - sharp_line) < 0.05
+        ]
+        sharp_ov = float(median([v[1] for v in misma_linea_sharp_books]))
+        sharp_un = float(median([v[2] for v in misma_linea_sharp_books]))
 
         if not _cumple_umbral_catalogo_playdoit(m_key, sharp_line):
             continue
 
-        # 2. Construir la línea objetivo de Playdoit:
-        #    Se toma la línea principal del Consenso Sharp con cuota estándar de referencia
-        #    en Playdoit (Altenar), topada en el benchmark (1.87 / -115) y respetando
-        #    la regla de retiro de Playdoit (momio >= -130 / 1.77).
-        misma_linea_sharp = [
+        # 2. Construir las líneas objetivo candidatas para Playdoit (Altenar):
+        #    (a) Línea principal Sharp con cuota benchmark de Playdoit (para catalizadores breaking).
+        #    (b) Líneas rezagadas reales en casas recreativas (BetMGM, Caesars, BetRivers, etc.)
+        #        cuando >= 2 casas suaves se quedan >= 0.5 pts atrás del Consenso Sharp (o >= 1 casa a >= 1.0 pt).
+        misma_linea_all = [
             vals for vals in books_dict.values() if abs(vals[0] - sharp_line) < 0.05
         ]
-        med_ov = float(median([v[1] for v in misma_linea_sharp])) if misma_linea_sharp else sharp_ov
-        med_un = float(median([v[2] for v in misma_linea_sharp])) if misma_linea_sharp else sharp_un
+        med_ov = float(median([v[1] for v in misma_linea_all])) if misma_linea_all else sharp_ov
+        med_un = float(median([v[2] for v in misma_linea_all])) if misma_linea_all else sharp_un
 
         lineas_candidatas: dict[float, tuple[float, float]] = {
             sharp_line: (round(min(med_ov, benchmark_cap), 2), round(min(med_un, benchmark_cap), 2))
         }
+
+        rezagadas_por_linea: dict[float, list[tuple[float, float]]] = {}
+        for bk, (b_line, b_ov, b_un) in books_dict.items():
+            if bk not in RECREATIONAL_PROXY_BOOKS:
+                continue
+            if abs(b_line - sharp_line) < 0.5:
+                continue
+            if not _cumple_umbral_catalogo_playdoit(m_key, b_line):
+                continue
+            rezagadas_por_linea.setdefault(b_line, []).append((b_ov, b_un))
+
+        for rec_line, pares_cuotas in rezagadas_por_linea.items():
+            diff_pts = abs(rec_line - sharp_line)
+            if len(pares_cuotas) >= 2 or (diff_pts >= 1.0 and len(pares_cuotas) >= 1):
+                rec_ov = round(min(float(median([p[0] for p in pares_cuotas])), benchmark_cap), 2)
+                rec_un = round(min(float(median([p[1] for p in pares_cuotas])), benchmark_cap), 2)
+                lineas_candidatas[rec_line] = (rec_ov, rec_un)
 
         # 3. Obtener estadísticas reales de temporada del jugador desde ESPN (independientes de las casas)
         perfil = ctx.active_players.get(p_norm)

@@ -529,6 +529,139 @@ def test_suite_10_rotacion_api_keys_y_blindaje_creditos():
     )
 
 
+def test_suite_11_blindaje_anti_drop_v3_0():
+    print("\n--- SUITE 11: Blindaje Anti-Drop v3.0 (Cero Doble Conteo Blowout, Ventaja Real Sharp y L10) ---")
+    print("Objetivo: Confirmar que las 4 derrotas recientes quedan bloqueadas, se preserva Jalen Green (WIN) y opera L10.")
+    from src.model_poisson import _calcular_multiplicador_catalizador_breaking
+    from src.nba_data import _combinar_temporada_y_forma_reciente, _es_nota_rotowire_vigente
+
+    # 1. Spread amplio (-15.5) sin baja nueva ni tope de minutos NO contamina m_breaking (debe ser 1.0)
+    inp_fox = PlayerProjectionInput(
+        player_name="De'Aaron Fox",
+        team_abbr="SA",
+        opponent_abbr="TOR",
+        market_type="player_points",
+        is_starter=True,
+        base_minutes=28.0,
+        rate_per_minute=0.49,
+        team_pace=99.5,
+        opp_pace=99.5,
+        game_spread=-15.5,
+        position="PG",
+    )
+    m_brk_fox = _calcular_multiplicador_catalizador_breaking(inp_fox)
+    assert_test(
+        f"v3.0 Blowout (-15.5) sin catalizador breaking mantiene m_breaking == 1.0 (obtenido: {m_brk_fox})",
+        abs(m_brk_fox - 1.0) < 1e-4,
+        f"Se esperaba 1.0, se obtuvo {m_brk_fox}"
+    )
+
+    # 2. Caso real LOSS 02-Dic (De'Aaron Fox UNDER 14.5 @ 1.79 con Spread -15.5, sin tope médico) -> BLOQUEADO
+    eval_fox = evaluar_oportunidad_prop(
+        inp=inp_fox,
+        playdoit_line=14.5,
+        playdoit_over_odds=1.87,
+        playdoit_under_odds=1.79,
+        sharp_line=14.5,
+        sharp_over_odds=2.06,
+        sharp_under_odds=1.74,
+    )
+    assert_test(
+        "v3.0 bloquea derrota histórica De'Aaron Fox (UNDER 14.5 en línea idéntica Sharp solo por Blowout)",
+        eval_fox is None,
+        f"No debió aprobarse De'Aaron Fox: {eval_fox}"
+    )
+
+    # 3. Caso real LOSS 02-Dic (Jakob Poeltl UNDER 8.5 @ 1.87 con compañeros recién OUT + Blowout +15.5) -> BLOQUEADO UNDER
+    inp_poeltl = PlayerProjectionInput(
+        player_name="Jakob Poeltl",
+        team_abbr="TOR",
+        opponent_abbr="SA",
+        market_type="player_rebounds",
+        is_starter=True,
+        base_minutes=29.0,
+        rate_per_minute=0.29,
+        team_pace=99.5,
+        opp_pace=99.5,
+        game_spread=15.5,
+        position="C",
+        teammates_out=[
+            TeammateOutInfo(player_name="Immanuel Quickley", position="PG", avg_minutes=31.0, is_newly_out=True),
+            TeammateOutInfo(player_name="Collin Murray-Boyles", position="PF", avg_minutes=24.0, is_newly_out=True),
+        ],
+        is_breaking_injury=True,
+    )
+    eval_poeltl = evaluar_oportunidad_prop(
+        inp=inp_poeltl,
+        playdoit_line=8.5,
+        playdoit_over_odds=1.87,
+        playdoit_under_odds=1.87,
+        sharp_line=8.5,
+        sharp_over_odds=1.91,
+        sharp_under_odds=1.87,
+    )
+    assert_test(
+        "v3.0 bloquea derrota histórica Jakob Poeltl (UNDER 8.5 cuando compañeros salieron OUT)",
+        eval_poeltl is None or eval_poeltl.side != "UNDER",
+        f"No debió aprobarse UNDER para Poeltl: {eval_poeltl}"
+    )
+
+    # 4. Caso real WIN 12-Nov (Jalen Green UNDER 13.5 @ 1.87 con minutes_cap_news=21.0) -> PRESERVADO
+    inp_green = PlayerProjectionInput(
+        player_name="Jalen Green",
+        team_abbr="PHX",
+        opponent_abbr="CHA",
+        market_type="player_points",
+        is_starter=True,
+        base_minutes=30.0,
+        rate_per_minute=0.45,
+        team_pace=99.5,
+        opp_pace=99.5,
+        game_spread=-4.5,
+        position="SG",
+        minutes_cap_news=21.0,
+    )
+    eval_green = evaluar_oportunidad_prop(
+        inp=inp_green,
+        playdoit_line=13.5,
+        playdoit_over_odds=1.87,
+        playdoit_under_odds=1.87,
+        sharp_line=13.5,
+        sharp_over_odds=1.91,
+        sharp_under_odds=1.91,
+    )
+    assert_test(
+        f"v3.0 preserva victoria genuina Jalen Green (UNDER 13.5 con tope 21 min -> Score: {eval_green.score_1_to_10 if eval_green else None})",
+        eval_green is not None and eval_green.side == "UNDER" and eval_green.score_1_to_10 >= 7.0,
+        f"Falló preservación de Jalen Green: {eval_green}"
+    )
+
+    # 5. Desfase real de línea recreativa (Playdoit 19.5 vs Sharp 18.5) -> APROBADO con EV positivo real
+    eval_lag = evaluar_oportunidad_prop(
+        inp=inp_fox,
+        playdoit_line=19.5,
+        playdoit_over_odds=1.87,
+        playdoit_under_odds=1.87,
+        sharp_line=18.5,
+        sharp_over_odds=1.95,
+        sharp_under_odds=1.83,
+    )
+    assert_test(
+        f"v3.0 aprueba línea recreativa rezagada (+1.0 pt vs Sharp -> Score: {eval_lag.score_1_to_10 if eval_lag else None})",
+        eval_lag is not None and eval_lag.side == "UNDER" and eval_lag.ev_pct >= config.MIN_EV_UNDER,
+        f"No aprobó desfase real de línea: {eval_lag}"
+    )
+
+    # 6. Combinación 65% L10 / 35% Temporada y caducidad de notas viejas de Rotowire (> 4 días)
+    comb = _combinar_temporada_y_forma_reciente((24.0, 0.40, 0.15, 0.10), (32.0, 0.60, 0.20, 0.15), peso_l10=0.65)
+    nota_vieja_ok = _es_nota_rotowire_vigente({"published": "2026-10-01T12:00:00Z"}, max_dias=4)
+    assert_test(
+        f"v3.0 pondera L10 65%/35% (min={comb[0]}, pts/m={comb[1]}) y descarta notas Rotowire viejas ({nota_vieja_ok})",
+        abs(comb[0] - 29.2) < 0.05 and abs(comb[1] - 0.53) < 0.005 and nota_vieja_ok is False,
+        f"comb={comb}, nota_vieja_ok={nota_vieja_ok}"
+    )
+
+
 def main():
     print(f"\n=========================================================================================")
     print(f"🤖 REPORTE DE AUDITORÍA INDEPENDIENTE PARA TERCERA IA — MUNETIPS NBA QUANT PIPELINE")
@@ -546,6 +679,7 @@ def main():
     test_suite_8_parches_consenso_red_team()
     test_suite_9_blindaje_v2_1_anti_sobreproyeccion()
     test_suite_10_rotacion_api_keys_y_blindaje_creditos()
+    test_suite_11_blindaje_anti_drop_v3_0()
     
     print("\n=========================================================================================")
     pct = (pruebas_pasadas / total_pruebas) * 100.0 if total_pruebas > 0 else 0
