@@ -2,13 +2,13 @@ name: Munetips NBA Cloud Scanner (24/7 Sin PC)
 
 on:
   schedule:
-    # 3 Ventanas de Oro NBA (optimizadas para que los 500 créditos gratuitos duren los 30 días del mes):
-    # 1. Mañana (Apertura consolidada + liquidación de ayer): 11:15 AM CDMX (17:15 UTC)
-    - cron: '15 17 * * *'
-    # 2. Tarde (Reportes oficiales de lesiones pre-partido): 4:30 PM CDMX (22:30 UTC)
-    - cron: '30 22 * * *'
-    # 3. Pre-Tipoff (Confirmación de quintetos iniciales): 5:45 PM CDMX (23:45 UTC)
-    - cron: '45 23 * * *'
+    # 3 Ventanas de Respaldo en la Nube en minutos impares (evita picos de cola :00/:15/:30/:45):
+    # 1. Mañana (Apertura consolidada + liquidación de ayer): 11:07 AM CDMX (17:07 UTC)
+    - cron: '07 17 * * *'
+    # 2. Tarde (Reportes oficiales de lesiones pre-partido): 4:23 PM CDMX (22:23 UTC)
+    - cron: '23 22 * * *'
+    # 3. Pre-Tipoff (Confirmación de quintetos iniciales): 5:41 PM CDMX (23:41 UTC)
+    - cron: '41 23 * * *'
 
   workflow_dispatch:
     inputs:
@@ -37,6 +37,8 @@ jobs:
     steps:
       - name: Descargar codigo del repositorio
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 5
 
       - name: Configurar Python 3.12
         uses: actions/setup-python@v5
@@ -69,6 +71,23 @@ jobs:
           git pull --rebase origin main || true
           # 1. Auditar y calificar automáticamente los partidos finalizados en ESPN Boxscore
           python scripts/verificar_resultados.py || true
+
+          # Protector anti-duplicado de créditos: si este job es un cron de respaldo (`schedule`)
+          # y el disparador puntual (`workflow_dispatch`) ya escaneó hace menos de 90 minutos,
+          # omitimos la llamada repetida a The Odds API para no gastar doble.
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            LAST_TS=$(git log -1 --format=%ct -- data/ 2>/dev/null || echo 0)
+            NOW_TS=$(date -u +%s)
+            DIFF_SEC=$((NOW_TS - LAST_TS))
+            if [ "$DIFF_SEC" -lt 5400 ]; then
+              echo "[COOLDOWN CRON] Escaneo puntual ya ejecutado hace $((DIFF_SEC / 60)) min (< 90 min). Omitiendo escaneo duplicado de respaldo."
+              mkdir -p data
+              git add data/ || true
+              git diff --staged --quiet || git commit -m "chore(data): actualizar bitacora CLV, resultados y cache NBA"
+              git push origin main || true
+              exit 0
+            fi
+          fi
 
           # 2. Escanear nuevos mercados en vivo
           python main.py --scan
