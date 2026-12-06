@@ -826,7 +826,7 @@
   },
   "cameron boozer": {
     "status": "OUT",
-    "last_out_date": "2026-12-05"
+    "last_out_date": "2026-12-06"
   },
   "carson cooper": {
     "status": "ACTIVE",
@@ -842,7 +842,7 @@
   },
   "jerami grant": {
     "status": "OUT",
-    "last_out_date": "2026-12-05"
+    "last_out_date": "2026-12-06"
   },
   "taylor hendricks": {
     "status": "ACTIVE",
@@ -850,7 +850,7 @@
   },
   "gg jackson": {
     "status": "OUT",
-    "last_out_date": "2026-12-05"
+    "last_out_date": "2026-12-06"
   },
   "ty jerome": {
     "status": "ACTIVE",
@@ -870,7 +870,7 @@
   },
   "scotty pippen": {
     "status": "OUT",
-    "last_out_date": "2026-12-05"
+    "last_out_date": "2026-12-06"
   },
   "quinten post": {
     "status": "ACTIVE",
@@ -1339,7 +1339,7 @@
   },
   "yang hansen": {
     "status": "OUT",
-    "last_out_date": "2026-12-05"
+    "last_out_date": "2026-12-06"
   },
   "scoot henderson": {
     "status": "ACTIVE",
@@ -1347,7 +1347,7 @@
   },
   "jrue holiday": {
     "status": "OUT",
-    "last_out_date": "2026-12-05"
+    "last_out_date": "2026-12-06"
   },
   "jayson kent": {
     "status": "ACTIVE",
@@ -1355,11 +1355,11 @@
   },
   "vit krejci": {
     "status": "OUT",
-    "last_out_date": "2026-12-05"
+    "last_out_date": "2026-12-06"
   },
   "damian lillard": {
     "status": "OUT",
-    "last_out_date": "2026-12-05"
+    "last_out_date": "2026-12-06"
   },
   "ja morant": {
     "status": "ACTIVE",
@@ -1371,7 +1371,7 @@
   },
   "shaedon sharpe": {
     "status": "OUT",
-    "last_out_date": "2026-12-05"
+    "last_out_date": "2026-12-06"
   },
   "john tonje": {
     "status": "ACTIVE",
@@ -1943,15 +1943,15 @@
   },
   "cade cunningham": {
     "status": "OUT",
-    "last_out_date": "2026-12-05"
+    "last_out_date": "2026-12-06"
   },
   "jalen duren": {
     "status": "OUT",
-    "last_out_date": "2026-12-05"
+    "last_out_date": "2026-12-06"
   },
   "javonte green": {
-    "status": "ACTIVE",
-    "last_out_date": null
+    "status": "OUT",
+    "last_out_date": "2026-12-06"
   },
   "elijah harkless": {
     "status": "ACTIVE",
@@ -1991,10 +1991,10 @@
   },
   "taurean prince": {
     "status": "OUT",
-    "last_out_date": "2026-12-05"
+    "last_out_date": "2026-12-06"
   },
   "paul reed": {
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "last_out_date": null
   },
   "duncan robinson": {
@@ -2087,7 +2087,7 @@
   },
   "richie saunders": {
     "status": "OUT",
-    "last_out_date": "2026-12-05"
+    "last_out_date": "2026-12-06"
   },
   "chris cenac": {
     "status": "ACTIVE",
