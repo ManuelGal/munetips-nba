@@ -148,7 +148,7 @@
     "last_out_date": null
   },
   "stephen curry": {
-    "status": "OUT",
+    "status": "ACTIVE",
     "last_out_date": "2026-12-07"
   },
   "draymond green": {
@@ -484,7 +484,7 @@
     "last_out_date": null
   },
   "coby white": {
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "last_out_date": null
   },
   "grant williams": {
