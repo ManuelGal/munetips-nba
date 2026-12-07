@@ -141,7 +141,7 @@
   },
   "jimmy butler": {
     "status": "OUT",
-    "last_out_date": "2026-12-02"
+    "last_out_date": "2026-12-07"
   },
   "lj cryer": {
     "status": "ACTIVE",
@@ -149,7 +149,7 @@
   },
   "stephen curry": {
     "status": "OUT",
-    "last_out_date": "2026-12-02"
+    "last_out_date": "2026-12-07"
   },
   "draymond green": {
     "status": "ACTIVE",
@@ -177,15 +177,15 @@
   },
   "moses moody": {
     "status": "OUT",
-    "last_out_date": "2026-12-02"
+    "last_out_date": "2026-12-07"
   },
   "georges niang": {
     "status": "ACTIVE",
     "last_out_date": null
   },
   "gary payton": {
-    "status": "ACTIVE",
-    "last_out_date": "2026-11-12"
+    "status": "OUT",
+    "last_out_date": "2026-12-07"
   },
   "brandin podziemski": {
     "status": "ACTIVE",
@@ -193,7 +193,7 @@
   },
   "kristaps porzingis": {
     "status": "OUT",
-    "last_out_date": "2026-12-02"
+    "last_out_date": "2026-12-07"
   },
   "will richard": {
     "status": "ACTIVE",
@@ -212,7 +212,7 @@
     "last_out_date": null
   },
   "giannis antetokounmpo": {
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "last_out_date": "2026-11-23"
   },
   "ryan conwell": {
@@ -453,7 +453,7 @@
   },
   "kon knueppel": {
     "status": "OUT",
-    "last_out_date": "2026-12-02"
+    "last_out_date": "2026-12-07"
   },
   "liam mcneeley": {
     "status": "ACTIVE",
@@ -476,7 +476,7 @@
     "last_out_date": null
   },
   "dennis schroder": {
-    "status": "OUT",
+    "status": "ACTIVE",
     "last_out_date": "2026-12-02"
   },
   "hannes steinbach": {
@@ -484,7 +484,7 @@
     "last_out_date": null
   },
   "coby white": {
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "last_out_date": null
   },
   "grant williams": {
@@ -1042,12 +1042,12 @@
     "last_out_date": null
   },
   "scottie barnes": {
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "last_out_date": "2026-11-19"
   },
   "rj barrett": {
     "status": "OUT",
-    "last_out_date": "2026-12-02"
+    "last_out_date": "2026-12-07"
   },
   "jamison battle": {
     "status": "ACTIVE",
@@ -1066,12 +1066,12 @@
     "last_out_date": null
   },
   "trayce jackson davis": {
-    "status": "ACTIVE",
-    "last_out_date": "2026-11-13"
+    "status": "OUT",
+    "last_out_date": "2026-12-07"
   },
   "kawhi leonard": {
     "status": "OUT",
-    "last_out_date": "2026-12-02"
+    "last_out_date": "2026-12-07"
   },
   "alijah martin": {
     "status": "ACTIVE",
@@ -1082,7 +1082,7 @@
     "last_out_date": null
   },
   "collin murray boyles": {
-    "status": "OUT",
+    "status": "ACTIVE",
     "last_out_date": "2026-12-02"
   },
   "jakob poeltl": {
@@ -1090,7 +1090,7 @@
     "last_out_date": null
   },
   "immanuel quickley": {
-    "status": "OUT",
+    "status": "ACTIVE",
     "last_out_date": "2026-12-02"
   },
   "jamal shead": {
@@ -1110,7 +1110,7 @@
     "last_out_date": null
   },
   "malik dia": {
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "last_out_date": null
   },
   "jeremiah fears": {
@@ -1122,7 +1122,7 @@
     "last_out_date": null
   },
   "herbert jones": {
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "last_out_date": null
   },
   "deandre jordan": {
@@ -1130,23 +1130,23 @@
     "last_out_date": null
   },
   "bennedict mathurin": {
-    "status": "QUESTIONABLE",
-    "last_out_date": "2026-11-30"
+    "status": "OUT",
+    "last_out_date": "2026-12-07"
   },
   "karlo matkovic": {
-    "status": "ACTIVE",
-    "last_out_date": null
+    "status": "OUT",
+    "last_out_date": "2026-12-07"
   },
   "bryce mcgowens": {
     "status": "ACTIVE",
     "last_out_date": "2026-11-22"
   },
   "yves missi": {
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "last_out_date": "2026-11-14"
   },
   "trey murphy": {
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "last_out_date": "2026-11-22"
   },
   "dejounte murray": {
@@ -1527,10 +1527,10 @@
   },
   "johnny furphy": {
     "status": "OUT",
-    "last_out_date": "2026-12-02"
+    "last_out_date": "2026-12-07"
   },
   "tyrese haliburton": {
-    "status": "OUT",
+    "status": "ACTIVE",
     "last_out_date": "2026-12-02"
   },
   "jay huff": {
@@ -1538,11 +1538,11 @@
     "last_out_date": null
   },
   "quenton jackson": {
-    "status": "ACTIVE",
-    "last_out_date": "2026-11-29"
+    "status": "OUT",
+    "last_out_date": "2026-12-07"
   },
   "tj mcconnell": {
-    "status": "OUT",
+    "status": "ACTIVE",
     "last_out_date": "2026-12-02"
   },
   "larry nance": {
@@ -1563,7 +1563,7 @@
   },
   "ben sheppard": {
     "status": "OUT",
-    "last_out_date": "2026-12-02"
+    "last_out_date": "2026-12-07"
   },
   "pascal siakam": {
     "status": "ACTIVE",
@@ -1719,11 +1719,11 @@
   },
   "nolan traore": {
     "status": "OUT",
-    "last_out_date": "2026-12-02"
+    "last_out_date": "2026-12-07"
   },
   "moritz wagner": {
     "status": "OUT",
-    "last_out_date": "2026-12-02"
+    "last_out_date": "2026-12-07"
   },
   "danny wolf": {
     "status": "ACTIVE",
@@ -1915,7 +1915,7 @@
   },
   "norman powell": {
     "status": "OUT",
-    "last_out_date": "2026-12-04"
+    "last_out_date": "2026-12-07"
   },
   "jaylin sellers": {
     "status": "ACTIVE",
@@ -1935,7 +1935,7 @@
   },
   "caleb wilson": {
     "status": "OUT",
-    "last_out_date": "2026-12-04"
+    "last_out_date": "2026-12-07"
   },
   "john collins": {
     "status": "ACTIVE",
