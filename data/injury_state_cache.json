@@ -212,8 +212,8 @@
     "last_out_date": null
   },
   "giannis antetokounmpo": {
-    "status": "QUESTIONABLE",
-    "last_out_date": "2026-11-23"
+    "status": "OUT",
+    "last_out_date": "2026-12-07"
   },
   "ryan conwell": {
     "status": "ACTIVE",
@@ -248,7 +248,7 @@
     "last_out_date": "2026-11-17"
   },
   "pelle larsson": {
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "last_out_date": "2026-11-17"
   },
   "davion mitchell": {
@@ -1890,8 +1890,8 @@
     "last_out_date": null
   },
   "josh giddey": {
-    "status": "ACTIVE",
-    "last_out_date": "2026-11-29"
+    "status": "OUT",
+    "last_out_date": "2026-12-07"
   },
   "jordan hawkins": {
     "status": "ACTIVE",
