@@ -853,7 +853,7 @@
     "last_out_date": "2026-12-09"
   },
   "ty jerome": {
-    "status": "OUT",
+    "status": "QUESTIONABLE",
     "last_out_date": "2026-12-09"
   },
   "karim lopez": {
@@ -1482,7 +1482,7 @@
     "last_out_date": null
   },
   "dylan harper": {
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "last_out_date": "2026-11-28"
   },
   "tobias harris": {
@@ -1490,7 +1490,7 @@
     "last_out_date": "2026-12-09"
   },
   "keldon johnson": {
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "last_out_date": null
   },
   "david jones garcia": {
@@ -1498,7 +1498,7 @@
     "last_out_date": null
   },
   "luke kornet": {
-    "status": "OUT",
+    "status": "QUESTIONABLE",
     "last_out_date": "2026-12-09"
   },
   "jordan mclaughlin": {
