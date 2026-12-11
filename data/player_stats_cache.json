@@ -459,11 +459,11 @@
     "has_real_stats": true
   },
   "4066993": {
-    "date": "2026-12-08",
-    "avg_minutes": 8.0,
-    "pts_per_min": 0.2625,
-    "reb_per_min": 0.1125,
-    "ast_per_min": 0.1625,
+    "date": "2026-12-11",
+    "avg_minutes": 9.1,
+    "pts_per_min": 0.2527,
+    "reb_per_min": 0.1209,
+    "ast_per_min": 0.1868,
     "minutes_cap": null,
     "has_real_stats": true
   },
@@ -3843,11 +3843,11 @@
     "has_real_stats": true
   },
   "5105817": {
-    "date": "2026-11-19",
-    "avg_minutes": 10.5,
-    "pts_per_min": 0.1905,
-    "reb_per_min": 0.2857,
-    "ast_per_min": 0.1429,
+    "date": "2026-12-11",
+    "avg_minutes": 9.0,
+    "pts_per_min": 0.2778,
+    "reb_per_min": 0.3111,
+    "ast_per_min": 0.2,
     "minutes_cap": null,
     "has_real_stats": true
   },
