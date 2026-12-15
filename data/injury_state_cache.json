@@ -1070,8 +1070,8 @@
     "last_out_date": "2026-12-15"
   },
   "kawhi leonard": {
-    "status": "ACTIVE",
-    "last_out_date": "2026-12-11"
+    "status": "OUT",
+    "last_out_date": "2026-12-15"
   },
   "alijah martin": {
     "status": "ACTIVE",
@@ -1278,7 +1278,7 @@
     "last_out_date": null
   },
   "lawson lovering": {
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "last_out_date": null
   },
   "sandro mamukelashvili": {
