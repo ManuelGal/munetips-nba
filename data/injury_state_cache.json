@@ -136,7 +136,7 @@
     "last_out_date": "2026-12-24"
   },
   "charles bassey": {
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "last_out_date": null
   },
   "jimmy butler": {
@@ -148,11 +148,11 @@
     "last_out_date": null
   },
   "stephen curry": {
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "last_out_date": "2026-12-23"
   },
   "draymond green": {
-    "status": "OUT",
+    "status": "ACTIVE",
     "last_out_date": "2026-12-24"
   },
   "al horford": {
@@ -649,7 +649,7 @@
     "last_out_date": "2026-12-24"
   },
   "lebron james": {
-    "status": "OUT",
+    "status": "QUESTIONABLE",
     "last_out_date": "2026-12-24"
   },
   "caleb love": {
@@ -1190,7 +1190,7 @@
     "last_out_date": "2026-12-16"
   },
   "donte divincenzo": {
-    "status": "OUT",
+    "status": "ACTIVE",
     "last_out_date": "2026-12-24"
   },
   "ayo dosunmu": {
@@ -1230,7 +1230,7 @@
     "last_out_date": "2026-11-18"
   },
   "terrence shannon": {
-    "status": "OUT",
+    "status": "QUESTIONABLE",
     "last_out_date": "2026-12-24"
   },
   "cody williams": {
@@ -1246,7 +1246,7 @@
     "last_out_date": "2026-12-17"
   },
   "luka doncic": {
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "last_out_date": "2026-12-20"
   },
   "quentin grimes": {
