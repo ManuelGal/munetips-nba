@@ -1,6 +1,6 @@
 {
   "3136193": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 35.88,
     "pts_per_min": 0.9163,
     "reb_per_min": 0.1205,
@@ -9,7 +9,7 @@
     "has_real_stats": true
   },
   "4066383": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 32.27,
     "pts_per_min": 0.5627,
     "reb_per_min": 0.1859,
@@ -18,7 +18,7 @@
     "has_real_stats": true
   },
   "3155526": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 28.26,
     "pts_per_min": 0.7272,
     "reb_per_min": 0.097,
@@ -27,7 +27,7 @@
     "has_real_stats": true
   },
   "4888725": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 18.93,
     "pts_per_min": 0.1969,
     "reb_per_min": 0.2181,
@@ -36,7 +36,7 @@
     "has_real_stats": true
   },
   "4278585": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 28.07,
     "pts_per_min": 0.4208,
     "reb_per_min": 0.138,
@@ -45,7 +45,7 @@
     "has_real_stats": true
   },
   "4278402": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 22.37,
     "pts_per_min": 0.3153,
     "reb_per_min": 0.1986,
@@ -54,7 +54,7 @@
     "has_real_stats": true
   },
   "4437244": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 30.54,
     "pts_per_min": 0.5527,
     "reb_per_min": 0.1359,
@@ -63,7 +63,7 @@
     "has_real_stats": true
   },
   "4601023": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 22.28,
     "pts_per_min": 0.2041,
     "reb_per_min": 0.254,
@@ -72,7 +72,7 @@
     "has_real_stats": true
   },
   "3913174": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 18.08,
     "pts_per_min": 0.3451,
     "reb_per_min": 0.1186,
@@ -81,7 +81,7 @@
     "has_real_stats": true
   },
   "5203685": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 22.8,
     "pts_per_min": 0.3876,
     "reb_per_min": 0.34,
@@ -99,7 +99,7 @@
     "has_real_stats": true
   },
   "4701232": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 23.34,
     "pts_per_min": 0.4873,
     "reb_per_min": 0.2812,
@@ -108,7 +108,7 @@
     "has_real_stats": true
   },
   "4432573": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 34.0,
     "pts_per_min": 0.7206,
     "reb_per_min": 0.1912,
@@ -117,16 +117,16 @@
     "has_real_stats": true
   },
   "4066320": {
-    "date": "2026-12-23",
-    "avg_minutes": 32.44,
-    "pts_per_min": 0.6255,
-    "reb_per_min": 0.0977,
-    "ast_per_min": 0.1019,
+    "date": "2026-12-24",
+    "avg_minutes": 33.87,
+    "pts_per_min": 0.6361,
+    "reb_per_min": 0.0937,
+    "ast_per_min": 0.0973,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4348700": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 25.46,
     "pts_per_min": 0.3117,
     "reb_per_min": 0.3416,
@@ -135,16 +135,16 @@
     "has_real_stats": true
   },
   "4712849": {
-    "date": "2026-12-23",
-    "avg_minutes": 30.19,
-    "pts_per_min": 0.3959,
-    "reb_per_min": 0.1482,
-    "ast_per_min": 0.1538,
+    "date": "2026-12-24",
+    "avg_minutes": 30.57,
+    "pts_per_min": 0.361,
+    "reb_per_min": 0.1465,
+    "ast_per_min": 0.1304,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4278572": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 12.1,
     "pts_per_min": 0.3306,
     "reb_per_min": 0.1901,
@@ -153,7 +153,7 @@
     "has_real_stats": true
   },
   "3133635": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 15.36,
     "pts_per_min": 0.245,
     "reb_per_min": 0.0781,
@@ -162,25 +162,25 @@
     "has_real_stats": true
   },
   "4277847": {
-    "date": "2026-12-23",
-    "avg_minutes": 29.06,
-    "pts_per_min": 0.3489,
-    "reb_per_min": 0.2934,
-    "ast_per_min": 0.039,
+    "date": "2026-12-24",
+    "avg_minutes": 29.58,
+    "pts_per_min": 0.3611,
+    "reb_per_min": 0.2561,
+    "ast_per_min": 0.0429,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4702382": {
-    "date": "2026-12-23",
-    "avg_minutes": 31.08,
-    "pts_per_min": 0.4354,
-    "reb_per_min": 0.1171,
-    "ast_per_min": 0.0598,
+    "date": "2026-12-24",
+    "avg_minutes": 31.86,
+    "pts_per_min": 0.3978,
+    "reb_per_min": 0.1183,
+    "ast_per_min": 0.0503,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4065654": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 12.16,
     "pts_per_min": 0.1885,
     "reb_per_min": 0.2012,
@@ -189,7 +189,7 @@
     "has_real_stats": true
   },
   "4593034": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 8.9,
     "pts_per_min": 0.1798,
     "reb_per_min": 0.1685,
@@ -198,7 +198,7 @@
     "has_real_stats": true
   },
   "5214637": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 12.8,
     "pts_per_min": 0.2969,
     "reb_per_min": 0.25,
@@ -207,7 +207,7 @@
     "has_real_stats": true
   },
   "5239561": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 14.6,
     "pts_per_min": 0.2945,
     "reb_per_min": 0.089,
@@ -216,25 +216,25 @@
     "has_real_stats": true
   },
   "4432165": {
-    "date": "2026-12-23",
-    "avg_minutes": 29.48,
-    "pts_per_min": 0.7062,
-    "reb_per_min": 0.2019,
-    "ast_per_min": 0.2143,
+    "date": "2026-12-24",
+    "avg_minutes": 29.99,
+    "pts_per_min": 0.6458,
+    "reb_per_min": 0.1857,
+    "ast_per_min": 0.2188,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "6478": {
-    "date": "2026-12-23",
-    "avg_minutes": 20.06,
-    "pts_per_min": 0.3638,
-    "reb_per_min": 0.3178,
-    "ast_per_min": 0.1183,
+    "date": "2026-12-24",
+    "avg_minutes": 21.62,
+    "pts_per_min": 0.4017,
+    "reb_per_min": 0.3129,
+    "ast_per_min": 0.1052,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4566434": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 34.17,
     "pts_per_min": 0.7605,
     "reb_per_min": 0.1953,
@@ -243,16 +243,16 @@
     "has_real_stats": true
   },
   "4397886": {
-    "date": "2026-12-23",
-    "avg_minutes": 20.8,
-    "pts_per_min": 0.4287,
-    "reb_per_min": 0.3221,
-    "ast_per_min": 0.0992,
+    "date": "2026-12-24",
+    "avg_minutes": 21.72,
+    "pts_per_min": 0.4195,
+    "reb_per_min": 0.3428,
+    "ast_per_min": 0.0893,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "6430": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 28.56,
     "pts_per_min": 0.7508,
     "reb_per_min": 0.2064,
@@ -261,7 +261,7 @@
     "has_real_stats": true
   },
   "3975": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 29.95,
     "pts_per_min": 0.9358,
     "reb_per_min": 0.1205,
@@ -270,7 +270,7 @@
     "has_real_stats": true
   },
   "6589": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 26.36,
     "pts_per_min": 0.1922,
     "reb_per_min": 0.1648,
@@ -279,7 +279,7 @@
     "has_real_stats": true
   },
   "3213": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 18.16,
     "pts_per_min": 0.2681,
     "reb_per_min": 0.1892,
@@ -288,25 +288,25 @@
     "has_real_stats": true
   },
   "4703396": {
-    "date": "2026-12-23",
-    "avg_minutes": 8.3,
-    "pts_per_min": 0.4458,
-    "reb_per_min": 0.253,
-    "ast_per_min": 0.1205,
+    "date": "2026-12-24",
+    "avg_minutes": 8.9,
+    "pts_per_min": 0.4157,
+    "reb_per_min": 0.236,
+    "ast_per_min": 0.1348,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "5175737": {
-    "date": "2026-12-23",
-    "avg_minutes": 32.09,
-    "pts_per_min": 0.5535,
-    "reb_per_min": 0.192,
-    "ast_per_min": 0.1489,
+    "date": "2026-12-24",
+    "avg_minutes": 31.74,
+    "pts_per_min": 0.4997,
+    "reb_per_min": 0.1805,
+    "ast_per_min": 0.1395,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4066436": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 24.41,
     "pts_per_min": 0.4154,
     "reb_per_min": 0.1403,
@@ -315,7 +315,7 @@
     "has_real_stats": true
   },
   "4432171": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 28.62,
     "pts_per_min": 0.5221,
     "reb_per_min": 0.1138,
@@ -324,34 +324,34 @@
     "has_real_stats": true
   },
   "2990969": {
-    "date": "2026-12-23",
-    "avg_minutes": 16.57,
-    "pts_per_min": 0.2749,
-    "reb_per_min": 0.1145,
-    "ast_per_min": 0.0931,
+    "date": "2026-12-24",
+    "avg_minutes": 16.18,
+    "pts_per_min": 0.3278,
+    "reb_per_min": 0.1171,
+    "ast_per_min": 0.1213,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "3134903": {
-    "date": "2026-12-23",
-    "avg_minutes": 16.03,
-    "pts_per_min": 0.4134,
-    "reb_per_min": 0.2046,
-    "ast_per_min": 0.1323,
+    "date": "2026-12-24",
+    "avg_minutes": 16.38,
+    "pts_per_min": 0.4343,
+    "reb_per_min": 0.1924,
+    "ast_per_min": 0.1213,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4709138": {
-    "date": "2026-12-23",
-    "avg_minutes": 33.55,
-    "pts_per_min": 0.4947,
-    "reb_per_min": 0.1557,
-    "ast_per_min": 0.1248,
+    "date": "2026-12-24",
+    "avg_minutes": 33.03,
+    "pts_per_min": 0.5264,
+    "reb_per_min": 0.1503,
+    "ast_per_min": 0.1497,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "3102531": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 23.48,
     "pts_per_min": 0.5965,
     "reb_per_min": 0.2383,
@@ -360,34 +360,34 @@
     "has_real_stats": true
   },
   "4897262": {
-    "date": "2026-12-23",
-    "avg_minutes": 16.34,
-    "pts_per_min": 0.3083,
-    "reb_per_min": 0.1646,
-    "ast_per_min": 0.055,
+    "date": "2026-12-24",
+    "avg_minutes": 18.5,
+    "pts_per_min": 0.3842,
+    "reb_per_min": 0.1577,
+    "ast_per_min": 0.035,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4997536": {
-    "date": "2026-12-23",
-    "avg_minutes": 23.13,
-    "pts_per_min": 0.3627,
-    "reb_per_min": 0.1375,
-    "ast_per_min": 0.11,
+    "date": "2026-12-24",
+    "avg_minutes": 23.49,
+    "pts_per_min": 0.4262,
+    "reb_per_min": 0.1457,
+    "ast_per_min": 0.1031,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4397040": {
-    "date": "2026-12-23",
-    "avg_minutes": 16.23,
-    "pts_per_min": 0.7019,
-    "reb_per_min": 0.0995,
-    "ast_per_min": 0.0837,
+    "date": "2026-12-24",
+    "avg_minutes": 16.62,
+    "pts_per_min": 0.6944,
+    "reb_per_min": 0.1052,
+    "ast_per_min": 0.1074,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4066261": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 34.99,
     "pts_per_min": 0.6893,
     "reb_per_min": 0.2543,
@@ -396,7 +396,7 @@
     "has_real_stats": true
   },
   "3032977": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 32.2,
     "pts_per_min": 0.8105,
     "reb_per_min": 0.4045,
@@ -405,7 +405,7 @@
     "has_real_stats": true
   },
   "2528210": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 15.41,
     "pts_per_min": 0.3689,
     "reb_per_min": 0.1382,
@@ -423,7 +423,7 @@
     "has_real_stats": true
   },
   "4997528": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 17.6,
     "pts_per_min": 0.4843,
     "reb_per_min": 0.1543,
@@ -432,7 +432,7 @@
     "has_real_stats": true
   },
   "4601025": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 28.95,
     "pts_per_min": 0.4093,
     "reb_per_min": 0.1441,
@@ -441,7 +441,7 @@
     "has_real_stats": true
   },
   "4278053": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 35.07,
     "pts_per_min": 0.3908,
     "reb_per_min": 0.089,
@@ -450,7 +450,7 @@
     "has_real_stats": true
   },
   "3064482": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 17.23,
     "pts_per_min": 0.3346,
     "reb_per_min": 0.2847,
@@ -459,7 +459,7 @@
     "has_real_stats": true
   },
   "4066993": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 14.44,
     "pts_per_min": 0.1743,
     "reb_per_min": 0.1182,
@@ -468,7 +468,7 @@
     "has_real_stats": true
   },
   "6475": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 26.13,
     "pts_per_min": 0.5309,
     "reb_per_min": 0.0863,
@@ -477,7 +477,7 @@
     "has_real_stats": true
   },
   "3059319": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 20.45,
     "pts_per_min": 0.3382,
     "reb_per_min": 0.1025,
@@ -486,56 +486,56 @@
     "has_real_stats": true
   },
   "4278039": {
-    "date": "2026-12-23",
-    "avg_minutes": 32.78,
-    "pts_per_min": 0.6867,
-    "reb_per_min": 0.1087,
-    "ast_per_min": 0.0994,
+    "date": "2026-12-24",
+    "avg_minutes": 32.52,
+    "pts_per_min": 0.6725,
+    "reb_per_min": 0.1057,
+    "ast_per_min": 0.1121,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4869342": {
-    "date": "2026-12-23",
-    "avg_minutes": 32.05,
-    "pts_per_min": 0.2432,
-    "reb_per_min": 0.2733,
-    "ast_per_min": 0.2107,
+    "date": "2026-12-24",
+    "avg_minutes": 32.56,
+    "pts_per_min": 0.2397,
+    "reb_per_min": 0.2768,
+    "ast_per_min": 0.2191,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4431941": {
-    "date": "2026-12-23",
-    "avg_minutes": 10.05,
-    "pts_per_min": 0.4641,
-    "reb_per_min": 0.1378,
-    "ast_per_min": 0.1266,
+    "date": "2026-12-24",
+    "avg_minutes": 12.0,
+    "pts_per_min": 0.4163,
+    "reb_per_min": 0.1209,
+    "ast_per_min": 0.1604,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4397020": {
-    "date": "2026-12-23",
-    "avg_minutes": 29.24,
-    "pts_per_min": 0.3255,
-    "reb_per_min": 0.1323,
-    "ast_per_min": 0.0542,
+    "date": "2026-12-24",
+    "avg_minutes": 28.95,
+    "pts_per_min": 0.4033,
+    "reb_per_min": 0.1536,
+    "ast_per_min": 0.0643,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "5106262": {
-    "date": "2026-12-23",
-    "avg_minutes": 18.54,
-    "pts_per_min": 0.4467,
-    "reb_per_min": 0.2341,
-    "ast_per_min": 0.0382,
+    "date": "2026-12-24",
+    "avg_minutes": 17.77,
+    "pts_per_min": 0.4662,
+    "reb_per_min": 0.2504,
+    "ast_per_min": 0.039,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "5149077": {
-    "date": "2026-12-23",
-    "avg_minutes": 32.04,
-    "pts_per_min": 0.4095,
-    "reb_per_min": 0.1155,
-    "ast_per_min": 0.2161,
+    "date": "2026-12-24",
+    "avg_minutes": 30.35,
+    "pts_per_min": 0.4127,
+    "reb_per_min": 0.1134,
+    "ast_per_min": 0.1801,
     "minutes_cap": null,
     "has_real_stats": true
   },
@@ -549,7 +549,7 @@
     "has_real_stats": true
   },
   "4712863": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 12.07,
     "pts_per_min": 0.2474,
     "reb_per_min": 0.2291,
@@ -558,7 +558,7 @@
     "has_real_stats": true
   },
   "4701230": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 31.18,
     "pts_per_min": 0.6179,
     "reb_per_min": 0.2408,
@@ -567,25 +567,25 @@
     "has_real_stats": true
   },
   "4280151": {
-    "date": "2026-12-23",
-    "avg_minutes": 20.79,
-    "pts_per_min": 0.5277,
-    "reb_per_min": 0.1687,
-    "ast_per_min": 0.0895,
+    "date": "2026-12-24",
+    "avg_minutes": 21.95,
+    "pts_per_min": 0.5359,
+    "reb_per_min": 0.1455,
+    "ast_per_min": 0.0799,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "3146557": {
-    "date": "2026-12-23",
-    "avg_minutes": 16.66,
-    "pts_per_min": 0.4469,
-    "reb_per_min": 0.2823,
-    "ast_per_min": 0.1038,
+    "date": "2026-12-24",
+    "avg_minutes": 16.41,
+    "pts_per_min": 0.3926,
+    "reb_per_min": 0.2712,
+    "ast_per_min": 0.1054,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "2490149": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 26.14,
     "pts_per_min": 0.5622,
     "reb_per_min": 0.1211,
@@ -594,7 +594,7 @@
     "has_real_stats": true
   },
   "4873201": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 12.62,
     "pts_per_min": 0.3312,
     "reb_per_min": 0.2272,
@@ -603,16 +603,16 @@
     "has_real_stats": true
   },
   "4431680": {
-    "date": "2026-12-23",
-    "avg_minutes": 29.47,
-    "pts_per_min": 0.5919,
-    "reb_per_min": 0.2537,
-    "ast_per_min": 0.0985,
+    "date": "2026-12-24",
+    "avg_minutes": 29.59,
+    "pts_per_min": 0.5845,
+    "reb_per_min": 0.2526,
+    "ast_per_min": 0.0936,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4397183": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 27.06,
     "pts_per_min": 0.4952,
     "reb_per_min": 0.1151,
@@ -630,25 +630,25 @@
     "has_real_stats": true
   },
   "4278129": {
-    "date": "2026-12-23",
-    "avg_minutes": 14.36,
-    "pts_per_min": 0.3151,
-    "reb_per_min": 0.3502,
-    "ast_per_min": 0.0165,
+    "date": "2026-12-24",
+    "avg_minutes": 14.59,
+    "pts_per_min": 0.302,
+    "reb_per_min": 0.3408,
+    "ast_per_min": 0.0248,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4845374": {
-    "date": "2026-12-23",
-    "avg_minutes": 14.96,
-    "pts_per_min": 0.3417,
-    "reb_per_min": 0.1195,
-    "ast_per_min": 0.0677,
+    "date": "2026-12-24",
+    "avg_minutes": 14.5,
+    "pts_per_min": 0.2966,
+    "reb_per_min": 0.0966,
+    "ast_per_min": 0.0966,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4432907": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 21.57,
     "pts_per_min": 0.3903,
     "reb_per_min": 0.4034,
@@ -657,70 +657,70 @@
     "has_real_stats": true
   },
   "5104155": {
-    "date": "2026-12-23",
-    "avg_minutes": 20.57,
-    "pts_per_min": 0.2376,
-    "reb_per_min": 0.1357,
-    "ast_per_min": 0.0324,
+    "date": "2026-12-24",
+    "avg_minutes": 22.82,
+    "pts_per_min": 0.3082,
+    "reb_per_min": 0.152,
+    "ast_per_min": 0.0336,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "6583": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 34.34,
-    "pts_per_min": 0.6528,
-    "reb_per_min": 0.3632,
-    "ast_per_min": 0.0833,
+    "pts_per_min": 0.6487,
+    "reb_per_min": 0.3728,
+    "ast_per_min": 0.0633,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "5142718": {
-    "date": "2026-12-23",
-    "avg_minutes": 34.73,
-    "pts_per_min": 0.4464,
-    "reb_per_min": 0.2019,
-    "ast_per_min": 0.0949,
+    "date": "2026-12-24",
+    "avg_minutes": 34.6,
+    "pts_per_min": 0.5036,
+    "reb_per_min": 0.1913,
+    "ast_per_min": 0.1113,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "5174563": {
-    "date": "2026-12-23",
-    "avg_minutes": 32.56,
-    "pts_per_min": 0.43,
-    "reb_per_min": 0.1597,
-    "ast_per_min": 0.1138,
+    "date": "2026-12-24",
+    "avg_minutes": 33.64,
+    "pts_per_min": 0.5434,
+    "reb_per_min": 0.1195,
+    "ast_per_min": 0.1055,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "5238230": {
-    "date": "2026-12-23",
-    "avg_minutes": 18.61,
-    "pts_per_min": 0.4846,
-    "reb_per_min": 0.0931,
-    "ast_per_min": 0.0501,
+    "date": "2026-12-24",
+    "avg_minutes": 18.86,
+    "pts_per_min": 0.448,
+    "reb_per_min": 0.1175,
+    "ast_per_min": 0.0663,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "6609": {
-    "date": "2026-12-23",
-    "avg_minutes": 15.35,
-    "pts_per_min": 0.2101,
-    "reb_per_min": 0.1384,
-    "ast_per_min": 0.0882,
+    "date": "2026-12-24",
+    "avg_minutes": 13.26,
+    "pts_per_min": 0.2113,
+    "reb_per_min": 0.0978,
+    "ast_per_min": 0.0629,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "5160992": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 26.5,
-    "pts_per_min": 0.4512,
-    "reb_per_min": 0.2291,
-    "ast_per_min": 0.075,
+    "pts_per_min": 0.4085,
+    "reb_per_min": 0.2327,
+    "ast_per_min": 0.0604,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4997537": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 15.45,
     "pts_per_min": 0.7055,
     "reb_per_min": 0.1955,
@@ -729,7 +729,7 @@
     "has_real_stats": true
   },
   "4606840": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 27.88,
     "pts_per_min": 0.4241,
     "reb_per_min": 0.1889,
@@ -738,34 +738,34 @@
     "has_real_stats": true
   },
   "4277905": {
-    "date": "2026-12-23",
-    "avg_minutes": 34.17,
-    "pts_per_min": 0.4979,
-    "reb_per_min": 0.0685,
-    "ast_per_min": 0.2472,
+    "date": "2026-12-24",
+    "avg_minutes": 34.43,
+    "pts_per_min": 0.4857,
+    "reb_per_min": 0.0793,
+    "ast_per_min": 0.2727,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "3135045": {
-    "date": "2026-12-23",
-    "avg_minutes": 31.99,
-    "pts_per_min": 0.4896,
-    "reb_per_min": 0.094,
-    "ast_per_min": 0.1032,
+    "date": "2026-12-24",
+    "avg_minutes": 29.26,
+    "pts_per_min": 0.4636,
+    "reb_per_min": 0.1061,
+    "ast_per_min": 0.1081,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "5060701": {
-    "date": "2026-12-23",
-    "avg_minutes": 17.63,
-    "pts_per_min": 0.5158,
-    "reb_per_min": 0.1492,
-    "ast_per_min": 0.1204,
+    "date": "2026-12-24",
+    "avg_minutes": 18.54,
+    "pts_per_min": 0.4247,
+    "reb_per_min": 0.1351,
+    "ast_per_min": 0.1416,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4433249": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 26.48,
     "pts_per_min": 0.2994,
     "reb_per_min": 0.3618,
@@ -774,7 +774,7 @@
     "has_real_stats": true
   },
   "4602025": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 21.2,
     "pts_per_min": 0.2028,
     "reb_per_min": 0.1509,
@@ -783,25 +783,25 @@
     "has_real_stats": true
   },
   "4576060": {
-    "date": "2026-12-23",
-    "avg_minutes": 20.34,
-    "pts_per_min": 0.35,
-    "reb_per_min": 0.3378,
-    "ast_per_min": 0.0614,
+    "date": "2026-12-24",
+    "avg_minutes": 22.03,
+    "pts_per_min": 0.3336,
+    "reb_per_min": 0.3448,
+    "ast_per_min": 0.0736,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4433287": {
-    "date": "2026-12-23",
-    "avg_minutes": 30.62,
-    "pts_per_min": 0.5765,
-    "reb_per_min": 0.1773,
-    "ast_per_min": 0.1238,
+    "date": "2026-12-24",
+    "avg_minutes": 31.4,
+    "pts_per_min": 0.6122,
+    "reb_per_min": 0.1683,
+    "ast_per_min": 0.1162,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "2583632": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 21.58,
     "pts_per_min": 0.2456,
     "reb_per_min": 0.1417,
@@ -810,47 +810,47 @@
     "has_real_stats": true
   },
   "4396971": {
-    "date": "2026-12-23",
-    "avg_minutes": 35.15,
-    "pts_per_min": 0.4306,
-    "reb_per_min": 0.2595,
-    "ast_per_min": 0.091,
+    "date": "2026-12-24",
+    "avg_minutes": 35.54,
+    "pts_per_min": 0.4936,
+    "reb_per_min": 0.2567,
+    "ast_per_min": 0.0935,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "5211176": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 14.28,
-    "pts_per_min": 0.5514,
+    "pts_per_min": 0.5251,
     "reb_per_min": 0.2019,
     "ast_per_min": 0.0431,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "3032979": {
-    "date": "2026-12-23",
-    "avg_minutes": 19.74,
-    "pts_per_min": 0.2716,
-    "reb_per_min": 0.1214,
-    "ast_per_min": 0.2001,
+    "date": "2026-12-24",
+    "avg_minutes": 21.57,
+    "pts_per_min": 0.3593,
+    "reb_per_min": 0.1164,
+    "ast_per_min": 0.1804,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4395651": {
-    "date": "2026-12-23",
-    "avg_minutes": 28.93,
-    "pts_per_min": 0.7031,
-    "reb_per_min": 0.0775,
-    "ast_per_min": 0.1601,
+    "date": "2026-12-24",
+    "avg_minutes": 26.33,
+    "pts_per_min": 0.7274,
+    "reb_per_min": 0.084,
+    "ast_per_min": 0.151,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4066218": {
-    "date": "2026-12-23",
-    "avg_minutes": 19.38,
-    "pts_per_min": 0.3289,
-    "reb_per_min": 0.0983,
-    "ast_per_min": 0.0259,
+    "date": "2026-12-24",
+    "avg_minutes": 19.91,
+    "pts_per_min": 0.3994,
+    "reb_per_min": 0.1026,
+    "ast_per_min": 0.0319,
     "minutes_cap": null,
     "has_real_stats": true
   },
@@ -864,7 +864,7 @@
     "has_real_stats": true
   },
   "4277951": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 17.0,
     "pts_per_min": 0.4776,
     "reb_per_min": 0.1737,
@@ -873,7 +873,7 @@
     "has_real_stats": true
   },
   "4251": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 30.0,
     "pts_per_min": 0.6279,
     "reb_per_min": 0.1395,
@@ -882,7 +882,7 @@
     "has_real_stats": true
   },
   "5175647": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 17.37,
     "pts_per_min": 0.2659,
     "reb_per_min": 0.235,
@@ -891,7 +891,7 @@
     "has_real_stats": true
   },
   "4065804": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 23.45,
     "pts_per_min": 0.4551,
     "reb_per_min": 0.1041,
@@ -900,7 +900,7 @@
     "has_real_stats": true
   },
   "4066354": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 30.12,
     "pts_per_min": 0.4953,
     "reb_per_min": 0.0679,
@@ -909,7 +909,7 @@
     "has_real_stats": true
   },
   "4397424": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 23.27,
     "pts_per_min": 0.4515,
     "reb_per_min": 0.2997,
@@ -918,7 +918,7 @@
     "has_real_stats": true
   },
   "4351852": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 21.99,
     "pts_per_min": 0.3106,
     "reb_per_min": 0.3144,
@@ -927,7 +927,7 @@
     "has_real_stats": true
   },
   "4593841": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 24.02,
     "pts_per_min": 0.4531,
     "reb_per_min": 0.3002,
@@ -936,7 +936,7 @@
     "has_real_stats": true
   },
   "4065648": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 36.3,
     "pts_per_min": 0.8251,
     "reb_per_min": 0.2336,
@@ -945,7 +945,7 @@
     "has_real_stats": true
   },
   "4683689": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 17.38,
     "pts_per_min": 0.3949,
     "reb_per_min": 0.1878,
@@ -954,7 +954,7 @@
     "has_real_stats": true
   },
   "3078576": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 32.22,
     "pts_per_min": 0.5129,
     "reb_per_min": 0.1124,
@@ -963,20 +963,20 @@
     "has_real_stats": true
   },
   "4066328": {
-    "date": "2026-12-23",
-    "avg_minutes": 28.98,
-    "pts_per_min": 0.4362,
-    "reb_per_min": 0.2887,
-    "ast_per_min": 0.0766,
+    "date": "2026-12-24",
+    "avg_minutes": 28.2,
+    "pts_per_min": 0.4665,
+    "reb_per_min": 0.292,
+    "ast_per_min": 0.0789,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "3934723": {
-    "date": "2026-12-23",
-    "avg_minutes": 14.6,
-    "pts_per_min": 0.5004,
-    "reb_per_min": 0.198,
-    "ast_per_min": 0.0524,
+    "date": "2026-12-24",
+    "avg_minutes": 14.47,
+    "pts_per_min": 0.5499,
+    "reb_per_min": 0.2265,
+    "ast_per_min": 0.0529,
     "minutes_cap": null,
     "has_real_stats": true
   },
@@ -990,16 +990,16 @@
     "has_real_stats": true
   },
   "3992": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 34.45,
-    "pts_per_min": 0.5778,
-    "reb_per_min": 0.1298,
-    "ast_per_min": 0.2103,
+    "pts_per_min": 0.5852,
+    "reb_per_min": 0.1186,
+    "ast_per_min": 0.2178,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "2995706": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 14.44,
     "pts_per_min": 0.418,
     "reb_per_min": 0.2628,
@@ -1008,43 +1008,43 @@
     "has_real_stats": true
   },
   "4066757": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 27.95,
-    "pts_per_min": 0.3974,
-    "reb_per_min": 0.095,
-    "ast_per_min": 0.0969,
+    "pts_per_min": 0.3798,
+    "reb_per_min": 0.0907,
+    "ast_per_min": 0.1012,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "3908809": {
-    "date": "2026-12-23",
-    "avg_minutes": 34.95,
-    "pts_per_min": 0.6726,
-    "reb_per_min": 0.1102,
-    "ast_per_min": 0.1562,
+    "date": "2026-12-24",
+    "avg_minutes": 34.69,
+    "pts_per_min": 0.6699,
+    "reb_per_min": 0.0961,
+    "ast_per_min": 0.1537,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4432158": {
-    "date": "2026-12-23",
-    "avg_minutes": 33.57,
-    "pts_per_min": 0.4938,
-    "reb_per_min": 0.264,
-    "ast_per_min": 0.0889,
+    "date": "2026-12-24",
+    "avg_minutes": 33.31,
+    "pts_per_min": 0.5052,
+    "reb_per_min": 0.2738,
+    "ast_per_min": 0.0895,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4701233": {
-    "date": "2026-12-23",
-    "avg_minutes": 18.38,
-    "pts_per_min": 0.2075,
-    "reb_per_min": 0.2262,
-    "ast_per_min": 0.1792,
+    "date": "2026-12-24",
+    "avg_minutes": 18.19,
+    "pts_per_min": 0.2294,
+    "reb_per_min": 0.2161,
+    "ast_per_min": 0.1748,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "5023693": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 18.6,
     "pts_per_min": 0.3817,
     "reb_per_min": 0.1398,
@@ -1053,16 +1053,16 @@
     "has_real_stats": true
   },
   "5041951": {
-    "date": "2026-12-23",
-    "avg_minutes": 20.21,
-    "pts_per_min": 0.4988,
-    "reb_per_min": 0.1292,
-    "ast_per_min": 0.0675,
+    "date": "2026-12-24",
+    "avg_minutes": 20.61,
+    "pts_per_min": 0.4366,
+    "reb_per_min": 0.1331,
+    "ast_per_min": 0.0663,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4683747": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 23.19,
     "pts_per_min": 0.2198,
     "reb_per_min": 0.1102,
@@ -1071,16 +1071,16 @@
     "has_real_stats": true
   },
   "4576087": {
-    "date": "2026-12-23",
-    "avg_minutes": 25.9,
-    "pts_per_min": 0.4395,
-    "reb_per_min": 0.1366,
-    "ast_per_min": 0.0567,
+    "date": "2026-12-24",
+    "avg_minutes": 25.12,
+    "pts_per_min": 0.4866,
+    "reb_per_min": 0.1461,
+    "ast_per_min": 0.0474,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4870562": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 17.12,
     "pts_per_min": 0.3993,
     "reb_per_min": 0.2064,
@@ -1089,7 +1089,7 @@
     "has_real_stats": true
   },
   "5105637": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 14.75,
     "pts_per_min": 0.2202,
     "reb_per_min": 0.2653,
@@ -1098,7 +1098,7 @@
     "has_real_stats": true
   },
   "3917376": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 29.12,
     "pts_per_min": 0.6422,
     "reb_per_min": 0.1662,
@@ -1107,7 +1107,7 @@
     "has_real_stats": true
   },
   "2581018": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 23.7,
     "pts_per_min": 0.2131,
     "reb_per_min": 0.0862,
@@ -1116,7 +1116,7 @@
     "has_real_stats": true
   },
   "5124612": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 35.31,
     "pts_per_min": 0.3024,
     "reb_per_min": 0.1425,
@@ -1125,7 +1125,7 @@
     "has_real_stats": true
   },
   "3059318": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 31.57,
     "pts_per_min": 0.6677,
     "reb_per_min": 0.2539,
@@ -1134,7 +1134,7 @@
     "has_real_stats": true
   },
   "4871141": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 9.2,
     "pts_per_min": 0.2391,
     "reb_per_min": 0.3152,
@@ -1143,7 +1143,7 @@
     "has_real_stats": true
   },
   "1966": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 33.09,
     "pts_per_min": 0.5182,
     "reb_per_min": 0.166,
@@ -1152,7 +1152,7 @@
     "has_real_stats": true
   },
   "4431678": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 34.0,
     "pts_per_min": 0.6783,
     "reb_per_min": 0.0748,
@@ -1161,7 +1161,7 @@
     "has_real_stats": true
   },
   "4351851": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 20.3,
     "pts_per_min": 0.3497,
     "reb_per_min": 0.0707,
@@ -1170,7 +1170,7 @@
     "has_real_stats": true
   },
   "3912848": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 26.04,
     "pts_per_min": 0.1817,
     "reb_per_min": 0.1713,
@@ -1179,7 +1179,7 @@
     "has_real_stats": true
   },
   "4432446": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 11.43,
     "pts_per_min": 0.2882,
     "reb_per_min": 0.2534,
@@ -1188,34 +1188,34 @@
     "has_real_stats": true
   },
   "4593125": {
-    "date": "2026-12-23",
-    "avg_minutes": 20.73,
-    "pts_per_min": 0.4566,
-    "reb_per_min": 0.2007,
-    "ast_per_min": 0.101,
+    "date": "2026-12-24",
+    "avg_minutes": 20.5,
+    "pts_per_min": 0.4358,
+    "reb_per_min": 0.2003,
+    "ast_per_min": 0.1158,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4432582": {
-    "date": "2026-12-23",
-    "avg_minutes": 13.72,
-    "pts_per_min": 0.3219,
-    "reb_per_min": 0.1153,
-    "ast_per_min": 0.0305,
+    "date": "2026-12-24",
+    "avg_minutes": 16.54,
+    "pts_per_min": 0.4698,
+    "reb_per_min": 0.1076,
+    "ast_per_min": 0.0485,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4896372": {
-    "date": "2026-12-23",
-    "avg_minutes": 16.18,
-    "pts_per_min": 0.6284,
-    "reb_per_min": 0.075,
-    "ast_per_min": 0.1508,
+    "date": "2026-12-24",
+    "avg_minutes": 16.3,
+    "pts_per_min": 0.5502,
+    "reb_per_min": 0.0767,
+    "ast_per_min": 0.1739,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "5279129": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 11.5,
     "pts_per_min": 0.4609,
     "reb_per_min": 0.1739,
@@ -1224,25 +1224,25 @@
     "has_real_stats": true
   },
   "5041939": {
-    "date": "2026-12-23",
-    "avg_minutes": 36.69,
-    "pts_per_min": 0.8261,
-    "reb_per_min": 0.2132,
-    "ast_per_min": 0.2672,
+    "date": "2026-12-24",
+    "avg_minutes": 36.73,
+    "pts_per_min": 0.8402,
+    "reb_per_min": 0.214,
+    "ast_per_min": 0.2566,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4278049": {
-    "date": "2026-12-23",
-    "avg_minutes": 26.17,
-    "pts_per_min": 0.4939,
-    "reb_per_min": 0.2791,
-    "ast_per_min": 0.0515,
+    "date": "2026-12-24",
+    "avg_minutes": 26.54,
+    "pts_per_min": 0.4464,
+    "reb_per_min": 0.2983,
+    "ast_per_min": 0.0771,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "6442": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 30.41,
     "pts_per_min": 0.5175,
     "reb_per_min": 0.1152,
@@ -1251,16 +1251,16 @@
     "has_real_stats": true
   },
   "4873153": {
-    "date": "2026-12-23",
-    "avg_minutes": 21.23,
-    "pts_per_min": 0.3574,
-    "reb_per_min": 0.2643,
-    "ast_per_min": 0.0875,
+    "date": "2026-12-24",
+    "avg_minutes": 23.06,
+    "pts_per_min": 0.3725,
+    "reb_per_min": 0.3068,
+    "ast_per_min": 0.0809,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4683688": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 16.92,
     "pts_per_min": 0.2278,
     "reb_per_min": 0.3323,
@@ -1269,34 +1269,34 @@
     "has_real_stats": true
   },
   "4278594": {
-    "date": "2026-12-23",
-    "avg_minutes": 23.0,
-    "pts_per_min": 0.5045,
-    "reb_per_min": 0.1115,
-    "ast_per_min": 0.0837,
+    "date": "2026-12-24",
+    "avg_minutes": 21.95,
+    "pts_per_min": 0.489,
+    "reb_per_min": 0.1094,
+    "ast_per_min": 0.0855,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "3138160": {
-    "date": "2026-12-23",
-    "avg_minutes": 25.25,
-    "pts_per_min": 0.2511,
-    "reb_per_min": 0.1254,
-    "ast_per_min": 0.1276,
+    "date": "2026-12-24",
+    "avg_minutes": 26.55,
+    "pts_per_min": 0.2877,
+    "reb_per_min": 0.1095,
+    "ast_per_min": 0.1309,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "5211175": {
-    "date": "2026-12-23",
-    "avg_minutes": 24.59,
-    "pts_per_min": 0.4542,
-    "reb_per_min": 0.137,
-    "ast_per_min": 0.0421,
+    "date": "2026-12-24",
+    "avg_minutes": 26.48,
+    "pts_per_min": 0.5051,
+    "reb_per_min": 0.1323,
+    "ast_per_min": 0.0455,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4432107": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 12.0,
     "pts_per_min": 0.3167,
     "reb_per_min": 0.075,
@@ -1305,7 +1305,7 @@
     "has_real_stats": true
   },
   "4278078": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 31.34,
     "pts_per_min": 0.4754,
     "reb_per_min": 0.22,
@@ -1323,7 +1323,7 @@
     "has_real_stats": true
   },
   "4873138": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 29.59,
     "pts_per_min": 0.5284,
     "reb_per_min": 0.1244,
@@ -1332,7 +1332,7 @@
     "has_real_stats": true
   },
   "4277919": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 17.8,
     "pts_per_min": 0.3876,
     "reb_per_min": 0.3146,
@@ -1341,7 +1341,7 @@
     "has_real_stats": true
   },
   "4683766": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 16.32,
     "pts_per_min": 0.3868,
     "reb_per_min": 0.1426,
@@ -1350,7 +1350,7 @@
     "has_real_stats": true
   },
   "4433627": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 32.8,
     "pts_per_min": 0.5497,
     "reb_per_min": 0.0906,
@@ -1359,7 +1359,7 @@
     "has_real_stats": true
   },
   "4432811": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 22.4,
     "pts_per_min": 0.1732,
     "reb_per_min": 0.0932,
@@ -1368,7 +1368,7 @@
     "has_real_stats": true
   },
   "4397077": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 21.38,
     "pts_per_min": 0.4204,
     "reb_per_min": 0.2607,
@@ -1377,7 +1377,7 @@
     "has_real_stats": true
   },
   "4277961": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 18.2,
     "pts_per_min": 0.6987,
     "reb_per_min": 0.2051,
@@ -1386,7 +1386,7 @@
     "has_real_stats": true
   },
   "4066336": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 29.52,
     "pts_per_min": 0.5194,
     "reb_per_min": 0.1968,
@@ -1395,7 +1395,7 @@
     "has_real_stats": true
   },
   "3133602": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 20.59,
     "pts_per_min": 0.2865,
     "reb_per_min": 0.0694,
@@ -1404,7 +1404,7 @@
     "has_real_stats": true
   },
   "3102530": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 22.31,
     "pts_per_min": 0.323,
     "reb_per_min": 0.3956,
@@ -1413,7 +1413,7 @@
     "has_real_stats": true
   },
   "4065663": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 14.12,
     "pts_per_min": 0.2549,
     "reb_per_min": 0.204,
@@ -1422,7 +1422,7 @@
     "has_real_stats": true
   },
   "5041955": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 29.56,
     "pts_per_min": 0.4519,
     "reb_per_min": 0.0906,
@@ -1431,7 +1431,7 @@
     "has_real_stats": true
   },
   "5105839": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 22.52,
     "pts_per_min": 0.6671,
     "reb_per_min": 0.2376,
@@ -1440,7 +1440,7 @@
     "has_real_stats": true
   },
   "5041935": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 27.86,
     "pts_per_min": 0.6227,
     "reb_per_min": 0.2754,
@@ -1449,7 +1449,7 @@
     "has_real_stats": true
   },
   "4903027": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 31.2,
     "pts_per_min": 0.7408,
     "reb_per_min": 0.2405,
@@ -1458,7 +1458,7 @@
     "has_real_stats": true
   },
   "4600663": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 21.61,
     "pts_per_min": 0.3962,
     "reb_per_min": 0.3203,
@@ -1467,7 +1467,7 @@
     "has_real_stats": true
   },
   "2991070": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 22.43,
     "pts_per_min": 0.5088,
     "reb_per_min": 0.086,
@@ -1476,7 +1476,7 @@
     "has_real_stats": true
   },
   "5105550": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 16.51,
     "pts_per_min": 0.3814,
     "reb_per_min": 0.17,
@@ -1485,7 +1485,7 @@
     "has_real_stats": true
   },
   "4065733": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 27.9,
     "pts_per_min": 0.6114,
     "reb_per_min": 0.1124,
@@ -1494,7 +1494,7 @@
     "has_real_stats": true
   },
   "4594326": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 25.04,
     "pts_per_min": 0.199,
     "reb_per_min": 0.1796,
@@ -1503,7 +1503,7 @@
     "has_real_stats": true
   },
   "4431785": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 14.71,
     "pts_per_min": 0.3788,
     "reb_per_min": 0.1383,
@@ -1512,7 +1512,7 @@
     "has_real_stats": true
   },
   "4593016": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 9.8,
     "pts_per_min": 0.3571,
     "reb_per_min": 0.2143,
@@ -1521,7 +1521,7 @@
     "has_real_stats": true
   },
   "4781746": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 16.41,
     "pts_per_min": 0.5721,
     "reb_per_min": 0.1464,
@@ -1530,7 +1530,7 @@
     "has_real_stats": true
   },
   "4433083": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 30.42,
     "pts_per_min": 0.5108,
     "reb_per_min": 0.1211,
@@ -1539,7 +1539,7 @@
     "has_real_stats": true
   },
   "4432810": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 20.21,
     "pts_per_min": 0.5361,
     "reb_per_min": 0.2494,
@@ -1548,7 +1548,7 @@
     "has_real_stats": true
   },
   "5112087": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 22.44,
     "pts_per_min": 0.3251,
     "reb_per_min": 0.1465,
@@ -1557,7 +1557,7 @@
     "has_real_stats": true
   },
   "2991350": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 23.52,
     "pts_per_min": 0.3985,
     "reb_per_min": 0.1643,
@@ -1566,34 +1566,34 @@
     "has_real_stats": true
   },
   "5105800": {
-    "date": "2026-12-23",
-    "avg_minutes": 18.55,
-    "pts_per_min": 0.1962,
-    "reb_per_min": 0.1093,
-    "ast_per_min": 0.0716,
+    "date": "2026-12-24",
+    "avg_minutes": 15.11,
+    "pts_per_min": 0.0548,
+    "reb_per_min": 0.1394,
+    "ast_per_min": 0.0638,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4278073": {
-    "date": "2026-12-23",
-    "avg_minutes": 34.36,
-    "pts_per_min": 0.8368,
-    "reb_per_min": 0.1297,
-    "ast_per_min": 0.1324,
+    "date": "2026-12-24",
+    "avg_minutes": 34.79,
+    "pts_per_min": 0.8493,
+    "reb_per_min": 0.1011,
+    "ast_per_min": 0.1373,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4222252": {
-    "date": "2026-12-23",
-    "avg_minutes": 28.23,
-    "pts_per_min": 0.2883,
-    "reb_per_min": 0.4005,
-    "ast_per_min": 0.0995,
+    "date": "2026-12-24",
+    "avg_minutes": 29.38,
+    "pts_per_min": 0.3549,
+    "reb_per_min": 0.3898,
+    "ast_per_min": 0.092,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4433255": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 30.0,
     "pts_per_min": 0.4,
     "reb_per_min": 0.3107,
@@ -1602,25 +1602,25 @@
     "has_real_stats": true
   },
   "5174983": {
-    "date": "2026-12-23",
-    "avg_minutes": 26.49,
-    "pts_per_min": 0.4688,
-    "reb_per_min": 0.3133,
-    "ast_per_min": 0.0792,
+    "date": "2026-12-24",
+    "avg_minutes": 27.21,
+    "pts_per_min": 0.4868,
+    "reb_per_min": 0.2831,
+    "ast_per_min": 0.098,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4683778": {
-    "date": "2026-12-23",
-    "avg_minutes": 30.03,
-    "pts_per_min": 0.6135,
-    "reb_per_min": 0.0651,
-    "ast_per_min": 0.0672,
+    "date": "2026-12-24",
+    "avg_minutes": 29.67,
+    "pts_per_min": 0.5999,
+    "reb_per_min": 0.0784,
+    "ast_per_min": 0.0724,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4900671": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 28.84,
     "pts_per_min": 0.5875,
     "reb_per_min": 0.1101,
@@ -1629,7 +1629,7 @@
     "has_real_stats": true
   },
   "4432185": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 16.67,
     "pts_per_min": 0.125,
     "reb_per_min": 0.2416,
@@ -1638,11 +1638,11 @@
     "has_real_stats": true
   },
   "5241364": {
-    "date": "2026-12-23",
-    "avg_minutes": 23.48,
-    "pts_per_min": 0.4458,
-    "reb_per_min": 0.1033,
-    "ast_per_min": 0.0843,
+    "date": "2026-12-24",
+    "avg_minutes": 23.82,
+    "pts_per_min": 0.3618,
+    "reb_per_min": 0.0968,
+    "ast_per_min": 0.0951,
     "minutes_cap": null,
     "has_real_stats": true
   },
@@ -1656,16 +1656,16 @@
     "has_real_stats": true
   },
   "5159925": {
-    "date": "2026-12-23",
-    "avg_minutes": 14.58,
-    "pts_per_min": 0.4159,
-    "reb_per_min": 0.1249,
-    "ast_per_min": 0.1014,
+    "date": "2026-12-24",
+    "avg_minutes": 14.91,
+    "pts_per_min": 0.3929,
+    "reb_per_min": 0.1246,
+    "ast_per_min": 0.1165,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4683692": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 16.3,
     "pts_per_min": 0.3865,
     "reb_per_min": 0.1656,
@@ -1674,7 +1674,7 @@
     "has_real_stats": true
   },
   "4593803": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 31.68,
     "pts_per_min": 0.4318,
     "reb_per_min": 0.1477,
@@ -1683,7 +1683,7 @@
     "has_real_stats": true
   },
   "4432823": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 16.2,
     "pts_per_min": 0.165,
     "reb_per_min": 0.2476,
@@ -1692,16 +1692,16 @@
     "has_real_stats": true
   },
   "3133626": {
-    "date": "2026-12-23",
-    "avg_minutes": 25.66,
-    "pts_per_min": 0.3534,
-    "reb_per_min": 0.157,
-    "ast_per_min": 0.0772,
+    "date": "2026-12-24",
+    "avg_minutes": 25.95,
+    "pts_per_min": 0.3809,
+    "reb_per_min": 0.1412,
+    "ast_per_min": 0.0701,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "5164559": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 21.6,
     "pts_per_min": 0.3984,
     "reb_per_min": 0.1362,
@@ -1710,7 +1710,7 @@
     "has_real_stats": true
   },
   "5082206": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 28.93,
     "pts_per_min": 0.4951,
     "reb_per_min": 0.196,
@@ -1719,7 +1719,7 @@
     "has_real_stats": true
   },
   "4997526": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 20.75,
     "pts_per_min": 0.3489,
     "reb_per_min": 0.1656,
@@ -1728,7 +1728,7 @@
     "has_real_stats": true
   },
   "4397475": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 19.91,
     "pts_per_min": 0.3773,
     "reb_per_min": 0.1317,
@@ -1737,7 +1737,7 @@
     "has_real_stats": true
   },
   "4395725": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 31.21,
     "pts_per_min": 0.5879,
     "reb_per_min": 0.103,
@@ -1746,7 +1746,7 @@
     "has_real_stats": true
   },
   "5214640": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 15.63,
     "pts_per_min": 0.3524,
     "reb_per_min": 0.2109,
@@ -1755,7 +1755,7 @@
     "has_real_stats": true
   },
   "4432848": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 28.41,
     "pts_per_min": 0.5526,
     "reb_per_min": 0.1941,
@@ -1773,7 +1773,7 @@
     "has_real_stats": true
   },
   "3134907": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 26.82,
     "pts_per_min": 0.4614,
     "reb_per_min": 0.1557,
@@ -1782,7 +1782,7 @@
     "has_real_stats": true
   },
   "2991043": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 17.25,
     "pts_per_min": 0.2302,
     "reb_per_min": 0.1215,
@@ -1791,7 +1791,7 @@
     "has_real_stats": true
   },
   "4397233": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 23.17,
     "pts_per_min": 0.2107,
     "reb_per_min": 0.1092,
@@ -1800,7 +1800,7 @@
     "has_real_stats": true
   },
   "4591725": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 28.53,
     "pts_per_min": 0.6173,
     "reb_per_min": 0.148,
@@ -1818,7 +1818,7 @@
     "has_real_stats": true
   },
   "3133628": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 25.29,
     "pts_per_min": 0.3676,
     "reb_per_min": 0.2847,
@@ -1827,7 +1827,7 @@
     "has_real_stats": true
   },
   "5105623": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 27.94,
     "pts_per_min": 0.5049,
     "reb_per_min": 0.2929,
@@ -1836,7 +1836,7 @@
     "has_real_stats": true
   },
   "4433134": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 35.0,
     "pts_per_min": 0.8344,
     "reb_per_min": 0.2054,
@@ -1845,34 +1845,34 @@
     "has_real_stats": true
   },
   "4395625": {
-    "date": "2026-12-23",
-    "avg_minutes": 32.52,
-    "pts_per_min": 0.5521,
-    "reb_per_min": 0.1694,
-    "ast_per_min": 0.1251,
+    "date": "2026-12-24",
+    "avg_minutes": 33.83,
+    "pts_per_min": 0.496,
+    "reb_per_min": 0.1708,
+    "ast_per_min": 0.1203,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4431893": {
-    "date": "2026-12-23",
-    "avg_minutes": 22.18,
-    "pts_per_min": 0.5556,
-    "reb_per_min": 0.2104,
-    "ast_per_min": 0.0422,
+    "date": "2026-12-24",
+    "avg_minutes": 22.12,
+    "pts_per_min": 0.5403,
+    "reb_per_min": 0.1999,
+    "ast_per_min": 0.0312,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "5149115": {
-    "date": "2026-12-23",
-    "avg_minutes": 22.24,
-    "pts_per_min": 0.2615,
-    "reb_per_min": 0.2214,
-    "ast_per_min": 0.025,
+    "date": "2026-12-24",
+    "avg_minutes": 23.71,
+    "pts_per_min": 0.2547,
+    "reb_per_min": 0.2133,
+    "ast_per_min": 0.0223,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "6450": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 26.0,
     "pts_per_min": 0.75,
     "reb_per_min": 0.2885,
@@ -1881,16 +1881,16 @@
     "has_real_stats": true
   },
   "5093267": {
-    "date": "2026-12-23",
-    "avg_minutes": 24.39,
-    "pts_per_min": 0.4957,
-    "reb_per_min": 0.2306,
-    "ast_per_min": 0.1137,
+    "date": "2026-12-24",
+    "avg_minutes": 25.87,
+    "pts_per_min": 0.5524,
+    "reb_per_min": 0.2497,
+    "ast_per_min": 0.1214,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "3134908": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 26.0,
     "pts_per_min": 0.4727,
     "reb_per_min": 0.2569,
@@ -1899,20 +1899,20 @@
     "has_real_stats": true
   },
   "4395724": {
-    "date": "2026-12-23",
-    "avg_minutes": 32.14,
-    "pts_per_min": 0.5352,
-    "reb_per_min": 0.1101,
-    "ast_per_min": 0.2078,
+    "date": "2026-12-24",
+    "avg_minutes": 32.44,
+    "pts_per_min": 0.6512,
+    "reb_per_min": 0.1,
+    "ast_per_min": 0.1859,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4432241": {
-    "date": "2026-12-23",
-    "avg_minutes": 23.27,
-    "pts_per_min": 0.2847,
-    "reb_per_min": 0.0534,
-    "ast_per_min": 0.2242,
+    "date": "2026-12-24",
+    "avg_minutes": 25.06,
+    "pts_per_min": 0.2613,
+    "reb_per_min": 0.0719,
+    "ast_per_min": 0.2131,
     "minutes_cap": null,
     "has_real_stats": true
   },
@@ -1926,16 +1926,16 @@
     "has_real_stats": true
   },
   "4684272": {
-    "date": "2026-12-23",
-    "avg_minutes": 32.31,
-    "pts_per_min": 0.3977,
-    "reb_per_min": 0.1306,
-    "ast_per_min": 0.071,
+    "date": "2026-12-24",
+    "avg_minutes": 31.62,
+    "pts_per_min": 0.3389,
+    "reb_per_min": 0.1295,
+    "ast_per_min": 0.0767,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4397136": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 24.7,
     "pts_per_min": 0.5004,
     "reb_per_min": 0.1504,
@@ -1944,7 +1944,7 @@
     "has_real_stats": true
   },
   "5144091": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 32.4,
     "pts_per_min": 0.4115,
     "reb_per_min": 0.1254,
@@ -1953,7 +1953,7 @@
     "has_real_stats": true
   },
   "4277813": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 20.06,
     "pts_per_min": 0.1918,
     "reb_per_min": 0.0757,
@@ -1962,7 +1962,7 @@
     "has_real_stats": true
   },
   "3442": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 16.04,
     "pts_per_min": 0.3108,
     "reb_per_min": 0.3867,
@@ -1971,7 +1971,7 @@
     "has_real_stats": true
   },
   "4683634": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 14.39,
     "pts_per_min": 0.3045,
     "reb_per_min": 0.0688,
@@ -1980,7 +1980,7 @@
     "has_real_stats": true
   },
   "4997538": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 13.07,
     "pts_per_min": 0.2497,
     "reb_per_min": 0.2462,
@@ -1989,7 +1989,7 @@
     "has_real_stats": true
   },
   "5061589": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 19.95,
     "pts_per_min": 0.3272,
     "reb_per_min": 0.3165,
@@ -1998,7 +1998,7 @@
     "has_real_stats": true
   },
   "4397688": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 33.55,
     "pts_per_min": 0.5193,
     "reb_per_min": 0.1207,
@@ -2007,7 +2007,7 @@
     "has_real_stats": true
   },
   "3907497": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 27.2,
     "pts_per_min": 0.449,
     "reb_per_min": 0.1399,
@@ -2016,7 +2016,7 @@
     "has_real_stats": true
   },
   "4277956": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 19.34,
     "pts_per_min": 0.5176,
     "reb_per_min": 0.0917,
@@ -2025,7 +2025,7 @@
     "has_real_stats": true
   },
   "4869780": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 20.34,
     "pts_per_min": 0.4077,
     "reb_per_min": 0.3185,
@@ -2034,7 +2034,7 @@
     "has_real_stats": true
   },
   "4431675": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 15.84,
     "pts_per_min": 0.3873,
     "reb_per_min": 0.1917,
@@ -2043,7 +2043,7 @@
     "has_real_stats": true
   },
   "4395628": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 34.51,
     "pts_per_min": 0.5947,
     "reb_per_min": 0.1427,
@@ -2052,7 +2052,7 @@
     "has_real_stats": true
   },
   "4432816": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 31.74,
     "pts_per_min": 0.7707,
     "reb_per_min": 0.1418,
@@ -2061,7 +2061,7 @@
     "has_real_stats": true
   },
   "5279133": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 19.65,
     "pts_per_min": 0.3622,
     "reb_per_min": 0.3553,
@@ -2070,7 +2070,7 @@
     "has_real_stats": true
   },
   "4432247": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 15.27,
     "pts_per_min": 0.3266,
     "reb_per_min": 0.1494,
@@ -2079,7 +2079,7 @@
     "has_real_stats": true
   },
   "3934673": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 27.38,
     "pts_per_min": 0.4307,
     "reb_per_min": 0.1482,
@@ -2088,7 +2088,7 @@
     "has_real_stats": true
   },
   "4397002": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 34.56,
     "pts_per_min": 0.5298,
     "reb_per_min": 0.1253,
@@ -2097,7 +2097,7 @@
     "has_real_stats": true
   },
   "4594268": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 33.77,
     "pts_per_min": 0.9852,
     "reb_per_min": 0.1412,
@@ -2106,7 +2106,7 @@
     "has_real_stats": true
   },
   "3032976": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 32.09,
     "pts_per_min": 0.3085,
     "reb_per_min": 0.3144,
@@ -2115,7 +2115,7 @@
     "has_real_stats": true
   },
   "4592492": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 23.3,
     "pts_per_min": 0.7167,
     "reb_per_min": 0.1472,
@@ -2124,7 +2124,7 @@
     "has_real_stats": true
   },
   "4433247": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 32.52,
     "pts_per_min": 0.4594,
     "reb_per_min": 0.1672,
@@ -2133,7 +2133,7 @@
     "has_real_stats": true
   },
   "3136196": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 21.8,
     "pts_per_min": 0.3747,
     "reb_per_min": 0.232,
@@ -2142,7 +2142,7 @@
     "has_real_stats": true
   },
   "4431671": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 35.24,
     "pts_per_min": 0.4821,
     "reb_per_min": 0.191,
@@ -2151,7 +2151,7 @@
     "has_real_stats": true
   },
   "4432847": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 27.27,
     "pts_per_min": 0.5797,
     "reb_per_min": 0.0697,
@@ -2160,7 +2160,7 @@
     "has_real_stats": true
   },
   "3945274": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 36.53,
     "pts_per_min": 1.0436,
     "reb_per_min": 0.2065,
@@ -2169,7 +2169,7 @@
     "has_real_stats": true
   },
   "4397014": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 31.05,
     "pts_per_min": 0.4361,
     "reb_per_min": 0.1171,
@@ -2178,7 +2178,7 @@
     "has_real_stats": true
   },
   "4433136": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 32.95,
     "pts_per_min": 0.3642,
     "reb_per_min": 0.3695,
@@ -2187,7 +2187,7 @@
     "has_real_stats": true
   },
   "4592691": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 30.31,
     "pts_per_min": 0.3094,
     "reb_per_min": 0.1422,
@@ -2196,7 +2196,7 @@
     "has_real_stats": true
   },
   "4278580": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 17.25,
     "pts_per_min": 0.3379,
     "reb_per_min": 0.1756,
@@ -2205,7 +2205,7 @@
     "has_real_stats": true
   },
   "4066457": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 36.89,
     "pts_per_min": 0.7481,
     "reb_per_min": 0.1259,
@@ -2214,7 +2214,7 @@
     "has_real_stats": true
   },
   "4277811": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 16.62,
     "pts_per_min": 0.5803,
     "reb_per_min": 0.1024,
@@ -2223,7 +2223,7 @@
     "has_real_stats": true
   },
   "3907498": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 24.67,
     "pts_per_min": 0.2395,
     "reb_per_min": 0.1128,
@@ -2232,7 +2232,7 @@
     "has_real_stats": true
   },
   "4278077": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 10.21,
     "pts_per_min": 0.082,
     "reb_per_min": 0.3073,
@@ -2241,7 +2241,7 @@
     "has_real_stats": true
   },
   "4433137": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 21.42,
     "pts_per_min": 0.3135,
     "reb_per_min": 0.1416,
@@ -2250,7 +2250,7 @@
     "has_real_stats": true
   },
   "4683021": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 34.98,
     "pts_per_min": 0.6075,
     "reb_per_min": 0.2191,
@@ -2259,7 +2259,7 @@
     "has_real_stats": true
   },
   "4431736": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 34.44,
     "pts_per_min": 0.4618,
     "reb_per_min": 0.1271,
@@ -2268,7 +2268,7 @@
     "has_real_stats": true
   },
   "5081727": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 24.2,
     "pts_per_min": 0.2304,
     "reb_per_min": 0.1558,
@@ -2277,7 +2277,7 @@
     "has_real_stats": true
   },
   "5105565": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 27.79,
     "pts_per_min": 0.3693,
     "reb_per_min": 0.3621,
@@ -2286,7 +2286,7 @@
     "has_real_stats": true
   },
   "5217746": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 8.2,
     "pts_per_min": 0.3659,
     "reb_per_min": 0.2805,
@@ -2295,7 +2295,7 @@
     "has_real_stats": true
   },
   "4683678": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 26.66,
     "pts_per_min": 0.4717,
     "reb_per_min": 0.1038,
@@ -2304,7 +2304,7 @@
     "has_real_stats": true
   },
   "3995": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 29.8,
     "pts_per_min": 0.4443,
     "reb_per_min": 0.1472,
@@ -2313,7 +2313,7 @@
     "has_real_stats": true
   },
   "4578893": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 13.14,
     "pts_per_min": 0.269,
     "reb_per_min": 0.1578,
@@ -2322,7 +2322,7 @@
     "has_real_stats": true
   },
   "6606": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 31.52,
     "pts_per_min": 0.7261,
     "reb_per_min": 0.1097,
@@ -2331,7 +2331,7 @@
     "has_real_stats": true
   },
   "4279888": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 31.91,
     "pts_per_min": 0.6227,
     "reb_per_min": 0.1009,
@@ -2340,7 +2340,7 @@
     "has_real_stats": true
   },
   "4914336": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 20.37,
     "pts_per_min": 0.5726,
     "reb_per_min": 0.1351,
@@ -2349,7 +2349,7 @@
     "has_real_stats": true
   },
   "4066211": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 15.2,
     "pts_per_min": 0.3361,
     "reb_per_min": 0.3957,
@@ -2358,7 +2358,7 @@
     "has_real_stats": true
   },
   "4706557": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 10.11,
     "pts_per_min": 0.2443,
     "reb_per_min": 0.124,
@@ -2367,7 +2367,7 @@
     "has_real_stats": true
   },
   "4431679": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 26.14,
     "pts_per_min": 0.4113,
     "reb_per_min": 0.2357,
@@ -2376,7 +2376,7 @@
     "has_real_stats": true
   },
   "5142620": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 35.01,
     "pts_per_min": 0.6455,
     "reb_per_min": 0.0906,
@@ -2385,7 +2385,7 @@
     "has_real_stats": true
   },
   "4395650": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 16.5,
     "pts_per_min": 0.1847,
     "reb_per_min": 0.1874,
@@ -2394,7 +2394,7 @@
     "has_real_stats": true
   },
   "4433174": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 12.6,
     "pts_per_min": 0.2698,
     "reb_per_min": 0.3571,
@@ -2403,7 +2403,7 @@
     "has_real_stats": true
   },
   "4065732": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 33.81,
     "pts_per_min": 0.4476,
     "reb_per_min": 0.141,
@@ -2412,7 +2412,7 @@
     "has_real_stats": true
   },
   "4917149": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 8.8,
     "pts_per_min": 0.0795,
     "reb_per_min": 0.1364,
@@ -2421,7 +2421,7 @@
     "has_real_stats": true
   },
   "3064440": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 29.33,
     "pts_per_min": 0.6046,
     "reb_per_min": 0.1243,
@@ -2430,7 +2430,7 @@
     "has_real_stats": true
   },
   "5107897": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 16.25,
     "pts_per_min": 0.2142,
     "reb_per_min": 0.1571,
@@ -2439,7 +2439,7 @@
     "has_real_stats": true
   },
   "4066262": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 14.24,
     "pts_per_min": 0.5317,
     "reb_per_min": 0.0751,
@@ -2448,7 +2448,7 @@
     "has_real_stats": true
   },
   "4594327": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 30.21,
     "pts_per_min": 0.3489,
     "reb_per_min": 0.1696,
@@ -2457,7 +2457,7 @@
     "has_real_stats": true
   },
   "4279318": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 9.7,
     "pts_per_min": 0.2887,
     "reb_per_min": 0.0928,
@@ -2466,7 +2466,7 @@
     "has_real_stats": true
   },
   "4898371": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 17.74,
     "pts_per_min": 0.4933,
     "reb_per_min": 0.3096,
@@ -2475,7 +2475,7 @@
     "has_real_stats": true
   },
   "3155942": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 28.47,
     "pts_per_min": 0.4904,
     "reb_per_min": 0.4336,
@@ -2484,7 +2484,7 @@
     "has_real_stats": true
   },
   "5106058": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 17.76,
     "pts_per_min": 0.226,
     "reb_per_min": 0.1005,
@@ -2493,7 +2493,7 @@
     "has_real_stats": true
   },
   "3907387": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 14.2,
     "pts_per_min": 0.1229,
     "reb_per_min": 0.2048,
@@ -2502,7 +2502,7 @@
     "has_real_stats": true
   },
   "6578": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 15.59,
     "pts_per_min": 0.2166,
     "reb_per_min": 0.0795,
@@ -2511,7 +2511,7 @@
     "has_real_stats": true
   },
   "5061568": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 22.66,
     "pts_per_min": 0.3084,
     "reb_per_min": 0.1536,
@@ -2520,7 +2520,7 @@
     "has_real_stats": true
   },
   "4845367": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 32.22,
     "pts_per_min": 0.5988,
     "reb_per_min": 0.1347,
@@ -2529,7 +2529,7 @@
     "has_real_stats": true
   },
   "4592479": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 31.07,
     "pts_per_min": 0.3624,
     "reb_per_min": 0.1871,
@@ -2538,7 +2538,7 @@
     "has_real_stats": true
   },
   "4066259": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 30.25,
     "pts_per_min": 0.4518,
     "reb_per_min": 0.1577,
@@ -2547,7 +2547,7 @@
     "has_real_stats": true
   },
   "5037871": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 31.7,
     "pts_per_min": 0.6074,
     "reb_per_min": 0.1487,
@@ -2556,7 +2556,7 @@
     "has_real_stats": true
   },
   "6440": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 21.61,
     "pts_per_min": 0.4984,
     "reb_per_min": 0.2901,
@@ -2565,7 +2565,7 @@
     "has_real_stats": true
   },
   "4395723": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 20.77,
     "pts_per_min": 0.3994,
     "reb_per_min": 0.1853,
@@ -2574,7 +2574,7 @@
     "has_real_stats": true
   },
   "3064560": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 14.35,
     "pts_per_min": 0.2163,
     "reb_per_min": 0.2163,
@@ -2583,7 +2583,7 @@
     "has_real_stats": true
   },
   "4395630": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 32.7,
     "pts_per_min": 0.4096,
     "reb_per_min": 0.1124,
@@ -2592,7 +2592,7 @@
     "has_real_stats": true
   },
   "5104157": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 32.67,
     "pts_per_min": 1.0022,
     "reb_per_min": 0.4082,
@@ -2601,7 +2601,7 @@
     "has_real_stats": true
   },
   "4431752": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 9.5,
     "pts_per_min": 0.3579,
     "reb_per_min": 0.1579,
@@ -2610,7 +2610,7 @@
     "has_real_stats": true
   },
   "5157066": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 8.5,
     "pts_per_min": 0.2353,
     "reb_per_min": 0.2941,
@@ -2619,7 +2619,7 @@
     "has_real_stats": true
   },
   "4396993": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 24.52,
     "pts_per_min": 0.784,
     "reb_per_min": 0.1281,
@@ -2628,7 +2628,7 @@
     "has_real_stats": true
   },
   "4065731": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 12.23,
     "pts_per_min": 0.4165,
     "reb_per_min": 0.2223,
@@ -2637,7 +2637,7 @@
     "has_real_stats": true
   },
   "4592829": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 19.18,
     "pts_per_min": 0.4445,
     "reb_per_min": 0.1248,
@@ -2646,7 +2646,7 @@
     "has_real_stats": true
   },
   "2530530": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 15.81,
     "pts_per_min": 0.4914,
     "reb_per_min": 0.129,
@@ -2655,7 +2655,7 @@
     "has_real_stats": true
   },
   "2580365": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 13.21,
     "pts_per_min": 0.3182,
     "reb_per_min": 0.1634,
@@ -2664,7 +2664,7 @@
     "has_real_stats": true
   },
   "4395712": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 34.06,
     "pts_per_min": 0.375,
     "reb_per_min": 0.0913,
@@ -2673,7 +2673,7 @@
     "has_real_stats": true
   },
   "4396909": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 30.17,
     "pts_per_min": 0.6055,
     "reb_per_min": 0.114,
@@ -2682,7 +2682,7 @@
     "has_real_stats": true
   },
   "3133603": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 27.37,
     "pts_per_min": 0.5166,
     "reb_per_min": 0.1071,
@@ -2691,7 +2691,7 @@
     "has_real_stats": true
   },
   "4433076": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 12.0,
     "pts_per_min": 0.25,
     "reb_per_min": 0.0833,
@@ -2700,7 +2700,7 @@
     "has_real_stats": true
   },
   "3149673": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 31.99,
     "pts_per_min": 0.6353,
     "reb_per_min": 0.1314,
@@ -2709,7 +2709,7 @@
     "has_real_stats": true
   },
   "4398207": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 16.98,
     "pts_per_min": 0.2785,
     "reb_per_min": 0.2405,
@@ -2718,7 +2718,7 @@
     "has_real_stats": true
   },
   "5105854": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 17.14,
     "pts_per_min": 0.2347,
     "reb_per_min": 0.1296,
@@ -2727,7 +2727,7 @@
     "has_real_stats": true
   },
   "4278355": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 20.07,
     "pts_per_min": 0.5923,
     "reb_per_min": 0.2058,
@@ -2736,7 +2736,7 @@
     "has_real_stats": true
   },
   "5106060": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 12.59,
     "pts_per_min": 0.3534,
     "reb_per_min": 0.2409,
@@ -2745,7 +2745,7 @@
     "has_real_stats": true
   },
   "4017837": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 27.52,
     "pts_per_min": 0.5028,
     "reb_per_min": 0.3956,
@@ -2754,7 +2754,7 @@
     "has_real_stats": true
   },
   "4277848": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 14.79,
     "pts_per_min": 0.5247,
     "reb_per_min": 0.2293,
@@ -2763,7 +2763,7 @@
     "has_real_stats": true
   },
   "4431767": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 30.36,
     "pts_per_min": 0.3428,
     "reb_per_min": 0.1419,
@@ -2772,7 +2772,7 @@
     "has_real_stats": true
   },
   "4698719": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 20.6,
     "pts_per_min": 0.3668,
     "reb_per_min": 0.2135,
@@ -2781,7 +2781,7 @@
     "has_real_stats": true
   },
   "3978": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 19.68,
     "pts_per_min": 0.5203,
     "reb_per_min": 0.157,
@@ -2799,7 +2799,7 @@
     "has_real_stats": true
   },
   "3064290": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 26.05,
     "pts_per_min": 0.3186,
     "reb_per_min": 0.2133,
@@ -2808,7 +2808,7 @@
     "has_real_stats": true
   },
   "4565698": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 13.3,
     "pts_per_min": 0.3308,
     "reb_per_min": 0.1504,
@@ -2817,7 +2817,7 @@
     "has_real_stats": true
   },
   "3138196": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 25.98,
     "pts_per_min": 0.4436,
     "reb_per_min": 0.1416,
@@ -2826,7 +2826,7 @@
     "has_real_stats": true
   },
   "3112335": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 34.6,
     "pts_per_min": 0.648,
     "reb_per_min": 0.2249,
@@ -2835,7 +2835,7 @@
     "has_real_stats": true
   },
   "4592427": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 16.22,
     "pts_per_min": 0.1996,
     "reb_per_min": 0.1255,
@@ -2844,7 +2844,7 @@
     "has_real_stats": true
   },
   "3135046": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 9.6,
     "pts_per_min": 0.1875,
     "reb_per_min": 0.0729,
@@ -2853,7 +2853,7 @@
     "has_real_stats": true
   },
   "3936299": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 34.57,
     "pts_per_min": 0.7412,
     "reb_per_min": 0.1274,
@@ -2862,7 +2862,7 @@
     "has_real_stats": true
   },
   "4432181": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 16.52,
     "pts_per_min": 0.6082,
     "reb_per_min": 0.1555,
@@ -2871,7 +2871,7 @@
     "has_real_stats": true
   },
   "5101761": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 29.52,
     "pts_per_min": 0.6197,
     "reb_per_min": 0.111,
@@ -2880,7 +2880,7 @@
     "has_real_stats": true
   },
   "4712896": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 23.22,
     "pts_per_min": 0.3278,
     "reb_per_min": 0.1652,
@@ -2889,7 +2889,7 @@
     "has_real_stats": true
   },
   "5175643": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 23.55,
     "pts_per_min": 0.6161,
     "reb_per_min": 0.0989,
@@ -2898,7 +2898,7 @@
     "has_real_stats": true
   },
   "4702177": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 20.23,
     "pts_per_min": 0.254,
     "reb_per_min": 0.0762,
@@ -2907,7 +2907,7 @@
     "has_real_stats": true
   },
   "5174655": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 13.1,
     "pts_per_min": 0.2595,
     "reb_per_min": 0.1527,
@@ -2916,7 +2916,7 @@
     "has_real_stats": true
   },
   "3907823": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 10.2,
     "pts_per_min": 0.1078,
     "reb_per_min": 0.0686,
@@ -2925,7 +2925,7 @@
     "has_real_stats": true
   },
   "4702670": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 16.29,
     "pts_per_min": 0.2235,
     "reb_per_min": 0.181,
@@ -2934,7 +2934,7 @@
     "has_real_stats": true
   },
   "4278104": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 31.97,
     "pts_per_min": 0.5179,
     "reb_per_min": 0.215,
@@ -2952,7 +2952,7 @@
     "has_real_stats": true
   },
   "3064514": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 33.54,
     "pts_per_min": 0.6269,
     "reb_per_min": 0.2131,
@@ -2961,7 +2961,7 @@
     "has_real_stats": true
   },
   "4432194": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 27.49,
     "pts_per_min": 0.3386,
     "reb_per_min": 0.3191,
@@ -2970,7 +2970,7 @@
     "has_real_stats": true
   },
   "5279130": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 22.36,
     "pts_per_min": 0.5797,
     "reb_per_min": 0.0483,
@@ -2979,7 +2979,7 @@
     "has_real_stats": true
   },
   "3150844": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 15.24,
     "pts_per_min": 0.5604,
     "reb_per_min": 0.2334,
@@ -2988,7 +2988,7 @@
     "has_real_stats": true
   },
   "5107173": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 23.09,
     "pts_per_min": 0.2938,
     "reb_per_min": 0.2384,
@@ -2997,7 +2997,7 @@
     "has_real_stats": true
   },
   "4277869": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 16.59,
     "pts_per_min": 0.3924,
     "reb_per_min": 0.0774,
@@ -3006,7 +3006,7 @@
     "has_real_stats": true
   },
   "3934719": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 32.3,
     "pts_per_min": 0.5112,
     "reb_per_min": 0.1818,
@@ -3015,7 +3015,7 @@
     "has_real_stats": true
   },
   "3147657": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 34.12,
     "pts_per_min": 0.4275,
     "reb_per_min": 0.1231,
@@ -3024,7 +3024,7 @@
     "has_real_stats": true
   },
   "3934672": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 36.54,
     "pts_per_min": 0.6572,
     "reb_per_min": 0.0602,
@@ -3033,7 +3033,7 @@
     "has_real_stats": true
   },
   "2528426": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 9.42,
     "pts_per_min": 0.2947,
     "reb_per_min": 0.1708,
@@ -3042,7 +3042,7 @@
     "has_real_stats": true
   },
   "5289900": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 13.02,
     "pts_per_min": 0.3105,
     "reb_per_min": 0.1615,
@@ -3051,7 +3051,7 @@
     "has_real_stats": true
   },
   "6585": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 12.88,
     "pts_per_min": 0.2281,
     "reb_per_min": 0.4175,
@@ -3060,7 +3060,7 @@
     "has_real_stats": true
   },
   "3062679": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 31.96,
     "pts_per_min": 0.2434,
     "reb_per_min": 0.1973,
@@ -3069,7 +3069,7 @@
     "has_real_stats": true
   },
   "4897943": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 13.25,
     "pts_per_min": 0.2917,
     "reb_per_min": 0.1585,
@@ -3078,7 +3078,7 @@
     "has_real_stats": true
   },
   "4433225": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 14.27,
     "pts_per_min": 0.42,
     "reb_per_min": 0.0981,
@@ -3087,7 +3087,7 @@
     "has_real_stats": true
   },
   "4431823": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 19.69,
     "pts_per_min": 0.3322,
     "reb_per_min": 0.1486,
@@ -3096,7 +3096,7 @@
     "has_real_stats": true
   },
   "3914044": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 30.48,
     "pts_per_min": 0.4268,
     "reb_per_min": 0.1078,
@@ -3105,7 +3105,7 @@
     "has_real_stats": true
   },
   "3136195": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 32.84,
     "pts_per_min": 0.5952,
     "reb_per_min": 0.4319,
@@ -3114,7 +3114,7 @@
     "has_real_stats": true
   },
   "2991235": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 13.37,
     "pts_per_min": 0.2799,
     "reb_per_min": 0.4208,
@@ -3123,7 +3123,7 @@
     "has_real_stats": true
   },
   "3037789": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 10.88,
     "pts_per_min": 0.3834,
     "reb_per_min": 0.0826,
@@ -3132,7 +3132,7 @@
     "has_real_stats": true
   },
   "3102529": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 12.23,
     "pts_per_min": 0.2478,
     "reb_per_min": 0.4802,
@@ -3141,7 +3141,7 @@
     "has_real_stats": true
   },
   "3202": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 33.59,
     "pts_per_min": 0.6525,
     "reb_per_min": 0.1083,
@@ -3150,7 +3150,7 @@
     "has_real_stats": true
   },
   "4433192": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 25.86,
     "pts_per_min": 0.4901,
     "reb_per_min": 0.2103,
@@ -3159,7 +3159,7 @@
     "has_real_stats": true
   },
   "5105553": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 8.9,
     "pts_per_min": 0.3258,
     "reb_per_min": 0.1124,
@@ -3168,7 +3168,7 @@
     "has_real_stats": true
   },
   "4871144": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 32.68,
     "pts_per_min": 0.6564,
     "reb_per_min": 0.2492,
@@ -3177,7 +3177,7 @@
     "has_real_stats": true
   },
   "4711272": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 19.05,
     "pts_per_min": 0.3777,
     "reb_per_min": 0.0789,
@@ -3186,7 +3186,7 @@
     "has_real_stats": true
   },
   "2990992": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 23.27,
     "pts_per_min": 0.3971,
     "reb_per_min": 0.1243,
@@ -3195,7 +3195,7 @@
     "has_real_stats": true
   },
   "4432639": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 28.87,
     "pts_per_min": 0.4472,
     "reb_per_min": 0.2464,
@@ -3204,7 +3204,7 @@
     "has_real_stats": true
   },
   "4684740": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 32.73,
     "pts_per_min": 0.523,
     "reb_per_min": 0.2376,
@@ -3213,7 +3213,7 @@
     "has_real_stats": true
   },
   "2991230": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 29.6,
     "pts_per_min": 0.383,
     "reb_per_min": 0.089,
@@ -3222,7 +3222,7 @@
     "has_real_stats": true
   },
   "5105555": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 11.84,
     "pts_per_min": 0.2048,
     "reb_per_min": 0.5222,
@@ -3231,7 +3231,7 @@
     "has_real_stats": true
   },
   "4711294": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 26.9,
     "pts_per_min": 0.5732,
     "reb_per_min": 0.1638,
@@ -3240,7 +3240,7 @@
     "has_real_stats": true
   },
   "4278067": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 22.7,
     "pts_per_min": 0.3779,
     "reb_per_min": 0.2308,
@@ -3249,7 +3249,7 @@
     "has_real_stats": true
   },
   "4066650": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 11.1,
     "pts_per_min": 0.3243,
     "reb_per_min": 0.2162,
@@ -3258,7 +3258,7 @@
     "has_real_stats": true
   },
   "5242496": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 13.86,
     "pts_per_min": 0.4701,
     "reb_per_min": 0.1979,
@@ -3267,7 +3267,7 @@
     "has_real_stats": true
   },
   "4871145": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 29.32,
     "pts_per_min": 0.3572,
     "reb_per_min": 0.2647,
@@ -3276,7 +3276,7 @@
     "has_real_stats": true
   },
   "2990984": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 17.12,
     "pts_per_min": 0.4441,
     "reb_per_min": 0.1965,
@@ -3285,7 +3285,7 @@
     "has_real_stats": true
   },
   "4395626": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 19.45,
     "pts_per_min": 0.7338,
     "reb_per_min": 0.1235,
@@ -3294,7 +3294,7 @@
     "has_real_stats": true
   },
   "5044385": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 12.94,
     "pts_per_min": 0.4405,
     "reb_per_min": 0.2345,
@@ -3303,7 +3303,7 @@
     "has_real_stats": true
   },
   "4432822": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 26.7,
     "pts_per_min": 0.3271,
     "reb_per_min": 0.1064,
@@ -3312,7 +3312,7 @@
     "has_real_stats": true
   },
   "2595516": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 30.12,
     "pts_per_min": 0.8039,
     "reb_per_min": 0.082,
@@ -3321,7 +3321,7 @@
     "has_real_stats": true
   },
   "4898010": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 17.64,
     "pts_per_min": 0.5524,
     "reb_per_min": 0.0757,
@@ -3330,7 +3330,7 @@
     "has_real_stats": true
   },
   "4397189": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 25.7,
     "pts_per_min": 0.4125,
     "reb_per_min": 0.2994,
@@ -3339,7 +3339,7 @@
     "has_real_stats": true
   },
   "4848625": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 12.66,
     "pts_per_min": 0.3964,
     "reb_per_min": 0.1117,
@@ -3348,7 +3348,7 @@
     "has_real_stats": true
   },
   "4431687": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 21.73,
     "pts_per_min": 0.3623,
     "reb_per_min": 0.173,
@@ -3357,7 +3357,7 @@
     "has_real_stats": true
   },
   "5095151": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 28.2,
     "pts_per_min": 0.6271,
     "reb_per_min": 0.2014,
@@ -3366,16 +3366,16 @@
     "has_real_stats": true
   },
   "3908845": {
-    "date": "2026-12-23",
-    "avg_minutes": 27.47,
-    "pts_per_min": 0.4949,
-    "reb_per_min": 0.2516,
-    "ast_per_min": 0.0733,
+    "date": "2026-12-24",
+    "avg_minutes": 27.63,
+    "pts_per_min": 0.4992,
+    "reb_per_min": 0.2318,
+    "ast_per_min": 0.0637,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4432166": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 37.01,
     "pts_per_min": 0.7198,
     "reb_per_min": 0.133,
@@ -3384,7 +3384,7 @@
     "has_real_stats": true
   },
   "4433621": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 18.46,
     "pts_per_min": 0.6675,
     "reb_per_min": 0.3792,
@@ -3393,79 +3393,79 @@
     "has_real_stats": true
   },
   "2596112": {
-    "date": "2026-12-23",
-    "avg_minutes": 16.23,
-    "pts_per_min": 0.458,
-    "reb_per_min": 0.1537,
-    "ast_per_min": 0.0219,
+    "date": "2026-12-24",
+    "avg_minutes": 14.36,
+    "pts_per_min": 0.2386,
+    "reb_per_min": 0.1225,
+    "ast_per_min": 0.0251,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4683771": {
-    "date": "2026-12-23",
-    "avg_minutes": 17.51,
-    "pts_per_min": 0.4476,
-    "reb_per_min": 0.1987,
-    "ast_per_min": 0.1029,
+    "date": "2026-12-24",
+    "avg_minutes": 16.4,
+    "pts_per_min": 0.4976,
+    "reb_per_min": 0.1698,
+    "ast_per_min": 0.0997,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4066372": {
-    "date": "2026-12-23",
-    "avg_minutes": 26.22,
-    "pts_per_min": 0.4345,
-    "reb_per_min": 0.0843,
-    "ast_per_min": 0.1422,
+    "date": "2026-12-24",
+    "avg_minutes": 27.0,
+    "pts_per_min": 0.4295,
+    "reb_per_min": 0.1111,
+    "ast_per_min": 0.1557,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "5107199": {
-    "date": "2026-12-23",
-    "avg_minutes": 32.64,
-    "pts_per_min": 0.5454,
-    "reb_per_min": 0.0796,
-    "ast_per_min": 0.1309,
+    "date": "2026-12-24",
+    "avg_minutes": 31.28,
+    "pts_per_min": 0.5187,
+    "reb_per_min": 0.1034,
+    "ast_per_min": 0.1491,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4395702": {
-    "date": "2026-12-23",
-    "avg_minutes": 29.45,
-    "pts_per_min": 0.3942,
-    "reb_per_min": 0.1001,
-    "ast_per_min": 0.1346,
+    "date": "2026-12-24",
+    "avg_minutes": 28.35,
+    "pts_per_min": 0.469,
+    "reb_per_min": 0.0703,
+    "ast_per_min": 0.1353,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4278562": {
-    "date": "2026-12-23",
-    "avg_minutes": 22.49,
-    "pts_per_min": 0.4306,
-    "reb_per_min": 0.2427,
-    "ast_per_min": 0.0772,
+    "date": "2026-12-24",
+    "avg_minutes": 20.6,
+    "pts_per_min": 0.4173,
+    "reb_per_min": 0.2942,
+    "ast_per_min": 0.0707,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "3157465": {
-    "date": "2026-12-23",
-    "avg_minutes": 30.91,
-    "pts_per_min": 0.4736,
-    "reb_per_min": 0.0772,
-    "ast_per_min": 0.0931,
+    "date": "2026-12-24",
+    "avg_minutes": 29.81,
+    "pts_per_min": 0.5025,
+    "reb_per_min": 0.0814,
+    "ast_per_min": 0.1101,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4684742": {
-    "date": "2026-12-23",
-    "avg_minutes": 30.13,
-    "pts_per_min": 0.4042,
-    "reb_per_min": 0.3113,
-    "ast_per_min": 0.1686,
+    "date": "2026-12-24",
+    "avg_minutes": 29.09,
+    "pts_per_min": 0.4114,
+    "reb_per_min": 0.3037,
+    "ast_per_min": 0.2098,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "6580": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 20.2,
     "pts_per_min": 0.4252,
     "reb_per_min": 0.0396,
@@ -3474,7 +3474,7 @@
     "has_real_stats": true
   },
   "5106258": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 14.87,
     "pts_per_min": 0.3467,
     "reb_per_min": 0.2568,
@@ -3483,7 +3483,7 @@
     "has_real_stats": true
   },
   "2991139": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 18.68,
     "pts_per_min": 0.1945,
     "reb_per_min": 0.1278,
@@ -3492,7 +3492,7 @@
     "has_real_stats": true
   },
   "4396907": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 31.94,
     "pts_per_min": 0.5962,
     "reb_per_min": 0.0678,
@@ -3501,7 +3501,7 @@
     "has_real_stats": true
   },
   "4066648": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 28.17,
     "pts_per_min": 0.4906,
     "reb_per_min": 0.2335,
@@ -3510,7 +3510,7 @@
     "has_real_stats": true
   },
   "3913176": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 27.12,
     "pts_per_min": 0.5304,
     "reb_per_min": 0.1575,
@@ -3519,7 +3519,7 @@
     "has_real_stats": true
   },
   "4432170": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 15.55,
     "pts_per_min": 0.3355,
     "reb_per_min": 0.3003,
@@ -3528,7 +3528,7 @@
     "has_real_stats": true
   },
   "3936099": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 24.6,
     "pts_per_min": 0.4248,
     "reb_per_min": 0.2048,
@@ -3537,7 +3537,7 @@
     "has_real_stats": true
   },
   "3448": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 23.35,
     "pts_per_min": 0.4666,
     "reb_per_min": 0.1562,
@@ -3546,7 +3546,7 @@
     "has_real_stats": true
   },
   "5075626": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 19.45,
     "pts_per_min": 0.373,
     "reb_per_min": 0.2186,
@@ -3555,7 +3555,7 @@
     "has_real_stats": true
   },
   "4396818": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 23.59,
     "pts_per_min": 0.4461,
     "reb_per_min": 0.1327,
@@ -3564,7 +3564,7 @@
     "has_real_stats": true
   },
   "5108024": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 14.99,
     "pts_per_min": 0.3508,
     "reb_per_min": 0.2474,
@@ -3573,7 +3573,7 @@
     "has_real_stats": true
   },
   "4702352": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 21.28,
     "pts_per_min": 0.314,
     "reb_per_min": 0.0905,
@@ -3582,7 +3582,7 @@
     "has_real_stats": true
   },
   "4065778": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 24.95,
     "pts_per_min": 0.3413,
     "reb_per_min": 0.1772,
@@ -3591,7 +3591,7 @@
     "has_real_stats": true
   },
   "5254165": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 23.94,
     "pts_per_min": 0.4755,
     "reb_per_min": 0.1428,
@@ -3600,7 +3600,7 @@
     "has_real_stats": true
   },
   "5107157": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 20.78,
     "pts_per_min": 0.3783,
     "reb_per_min": 0.0499,
@@ -3609,7 +3609,7 @@
     "has_real_stats": true
   },
   "5239590": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 8.0,
     "pts_per_min": 0.35,
     "reb_per_min": 0.1625,
@@ -3618,11 +3618,11 @@
     "has_real_stats": true
   },
   "5281370": {
-    "date": "2026-12-23",
-    "avg_minutes": 14.62,
-    "pts_per_min": 0.3047,
-    "reb_per_min": 0.4028,
-    "ast_per_min": 0.0581,
+    "date": "2026-12-24",
+    "avg_minutes": 12.51,
+    "pts_per_min": 0.3771,
+    "reb_per_min": 0.3827,
+    "ast_per_min": 0.0681,
     "minutes_cap": null,
     "has_real_stats": true
   },
@@ -3636,16 +3636,16 @@
     "has_real_stats": true
   },
   "4702656": {
-    "date": "2026-12-23",
-    "avg_minutes": 15.15,
-    "pts_per_min": 0.3439,
-    "reb_per_min": 0.2082,
-    "ast_per_min": 0.0533,
+    "date": "2026-12-24",
+    "avg_minutes": 15.09,
+    "pts_per_min": 0.3256,
+    "reb_per_min": 0.2118,
+    "ast_per_min": 0.0426,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "3195": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 14.53,
     "pts_per_min": 0.4056,
     "reb_per_min": 0.1025,
@@ -3654,7 +3654,7 @@
     "has_real_stats": true
   },
   "4703889": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 21.54,
     "pts_per_min": 0.3678,
     "reb_per_min": 0.1527,
@@ -3663,7 +3663,7 @@
     "has_real_stats": true
   },
   "4066399": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 8.5,
     "pts_per_min": 0.3176,
     "reb_per_min": 0.2941,
@@ -3672,7 +3672,7 @@
     "has_real_stats": true
   },
   "3134916": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 12.57,
     "pts_per_min": 0.2109,
     "reb_per_min": 0.1833,
@@ -3681,7 +3681,7 @@
     "has_real_stats": true
   },
   "4576086": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 17.73,
     "pts_per_min": 0.4059,
     "reb_per_min": 0.1136,
@@ -3690,7 +3690,7 @@
     "has_real_stats": true
   },
   "4684793": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 11.58,
     "pts_per_min": 0.3618,
     "reb_per_min": 0.3416,
@@ -3717,7 +3717,7 @@
     "has_real_stats": true
   },
   "4277922": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 15.06,
     "pts_per_min": 0.1986,
     "reb_per_min": 0.3365,
@@ -3726,7 +3726,7 @@
     "has_real_stats": true
   },
   "4683750": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 16.51,
     "pts_per_min": 0.4007,
     "reb_per_min": 0.0595,
@@ -3744,7 +3744,7 @@
     "has_real_stats": true
   },
   "4592435": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 8.93,
     "pts_per_min": 0.345,
     "reb_per_min": 0.2015,
@@ -3753,16 +3753,16 @@
     "has_real_stats": true
   },
   "4702384": {
-    "date": "2026-12-23",
-    "avg_minutes": 14.47,
-    "pts_per_min": 0.3047,
-    "reb_per_min": 0.1949,
-    "ast_per_min": 0.0277,
+    "date": "2026-12-24",
+    "avg_minutes": 16.53,
+    "pts_per_min": 0.3846,
+    "reb_per_min": 0.1719,
+    "ast_per_min": 0.0429,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "5106268": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 15.7,
     "pts_per_min": 0.3694,
     "reb_per_min": 0.1847,
@@ -3771,7 +3771,7 @@
     "has_real_stats": true
   },
   "4684806": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 15.36,
     "pts_per_min": 0.396,
     "reb_per_min": 0.1595,
@@ -3780,7 +3780,7 @@
     "has_real_stats": true
   },
   "5060631": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 10.75,
     "pts_per_min": 0.3749,
     "reb_per_min": 0.1242,
@@ -3789,7 +3789,7 @@
     "has_real_stats": true
   },
   "4702134": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 14.25,
     "pts_per_min": 0.2932,
     "reb_per_min": 0.3925,
@@ -3798,7 +3798,7 @@
     "has_real_stats": true
   },
   "4431772": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 15.69,
     "pts_per_min": 0.2068,
     "reb_per_min": 0.225,
@@ -3807,7 +3807,7 @@
     "has_real_stats": true
   },
   "4703115": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 18.59,
     "pts_per_min": 0.43,
     "reb_per_min": 0.1447,
@@ -3816,16 +3816,16 @@
     "has_real_stats": true
   },
   "4433149": {
-    "date": "2026-12-23",
-    "avg_minutes": 11.91,
-    "pts_per_min": 0.5863,
-    "reb_per_min": 0.0884,
-    "ast_per_min": 0.1013,
+    "date": "2026-12-24",
+    "avg_minutes": 12.63,
+    "pts_per_min": 0.4881,
+    "reb_per_min": 0.118,
+    "ast_per_min": 0.0934,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4595400": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 11.4,
     "pts_per_min": 0.4386,
     "reb_per_min": 0.1754,
@@ -3834,7 +3834,7 @@
     "has_real_stats": true
   },
   "4277843": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 18.56,
     "pts_per_min": 0.5986,
     "reb_per_min": 0.0507,
@@ -3843,7 +3843,7 @@
     "has_real_stats": true
   },
   "5105817": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 9.0,
     "pts_per_min": 0.2778,
     "reb_per_min": 0.3111,
@@ -3861,16 +3861,16 @@
     "has_real_stats": true
   },
   "4700852": {
-    "date": "2026-12-23",
-    "avg_minutes": 8.9,
-    "pts_per_min": 0.4382,
-    "reb_per_min": 0.0674,
-    "ast_per_min": 0.0449,
+    "date": "2026-12-24",
+    "avg_minutes": 12.0,
+    "pts_per_min": 0.4546,
+    "reb_per_min": 0.0394,
+    "ast_per_min": 0.0633,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4431684": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 11.06,
     "pts_per_min": 0.449,
     "reb_per_min": 0.2572,
@@ -3879,7 +3879,7 @@
     "has_real_stats": true
   },
   "3899664": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 11.81,
     "pts_per_min": 0.5943,
     "reb_per_min": 0.111,
@@ -3888,7 +3888,7 @@
     "has_real_stats": true
   },
   "5142621": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 11.72,
     "pts_per_min": 0.2392,
     "reb_per_min": 0.3343,
@@ -3897,7 +3897,7 @@
     "has_real_stats": true
   },
   "4683934": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 11.92,
     "pts_per_min": 0.119,
     "reb_per_min": 0.145,
@@ -3906,7 +3906,7 @@
     "has_real_stats": true
   },
   "3137259": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 13.72,
     "pts_per_min": 0.317,
     "reb_per_min": 0.0743,
@@ -3915,7 +3915,7 @@
     "has_real_stats": true
   },
   "5211983": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 9.1,
     "pts_per_min": 0.4176,
     "reb_per_min": 0.0879,
@@ -3933,25 +3933,25 @@
     "has_real_stats": true
   },
   "4397140": {
-    "date": "2026-12-23",
-    "avg_minutes": 19.77,
-    "pts_per_min": 0.5473,
-    "reb_per_min": 0.1761,
-    "ast_per_min": 0.1051,
+    "date": "2026-12-24",
+    "avg_minutes": 18.99,
+    "pts_per_min": 0.5688,
+    "reb_per_min": 0.1625,
+    "ast_per_min": 0.1294,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4397449": {
-    "date": "2026-12-23",
-    "avg_minutes": 12.78,
-    "pts_per_min": 0.2492,
-    "reb_per_min": 0.1216,
-    "ast_per_min": 0.2396,
+    "date": "2026-12-24",
+    "avg_minutes": 12.13,
+    "pts_per_min": 0.2756,
+    "reb_per_min": 0.0785,
+    "ast_per_min": 0.1859,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4432808": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 12.67,
     "pts_per_min": 0.2989,
     "reb_per_min": 0.3892,
@@ -3960,16 +3960,16 @@
     "has_real_stats": true
   },
   "5144126": {
-    "date": "2026-12-23",
-    "avg_minutes": 19.38,
-    "pts_per_min": 0.3493,
-    "reb_per_min": 0.0649,
-    "ast_per_min": 0.0311,
+    "date": "2026-12-24",
+    "avg_minutes": 21.38,
+    "pts_per_min": 0.3685,
+    "reb_per_min": 0.0778,
+    "ast_per_min": 0.0464,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4433629": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 12.07,
     "pts_per_min": 0.239,
     "reb_per_min": 0.0937,
@@ -3978,7 +3978,7 @@
     "has_real_stats": true
   },
   "5105592": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 8.0,
     "pts_per_min": 0.75,
     "reb_per_min": 0.1625,
@@ -4005,7 +4005,7 @@
     "has_real_stats": true
   },
   "4432174": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 14.82,
     "pts_per_min": 0.6375,
     "reb_per_min": 0.1329,
@@ -4014,7 +4014,7 @@
     "has_real_stats": true
   },
   "4592979": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 16.5,
     "pts_per_min": 0.4866,
     "reb_per_min": 0.0821,
@@ -4023,11 +4023,11 @@
     "has_real_stats": true
   },
   "4432586": {
-    "date": "2026-12-23",
-    "avg_minutes": 10.16,
-    "pts_per_min": 0.2665,
-    "reb_per_min": 0.1421,
-    "ast_per_min": 0.0634,
+    "date": "2026-12-24",
+    "avg_minutes": 8.5,
+    "pts_per_min": 0.2588,
+    "reb_per_min": 0.2118,
+    "ast_per_min": 0.0588,
     "minutes_cap": null,
     "has_real_stats": true
   },
@@ -4041,25 +4041,25 @@
     "has_real_stats": true
   },
   "5258459": {
-    "date": "2026-12-23",
-    "avg_minutes": 13.75,
-    "pts_per_min": 0.6066,
-    "reb_per_min": 0.0332,
-    "ast_per_min": 0.0834,
+    "date": "2026-12-24",
+    "avg_minutes": 14.05,
+    "pts_per_min": 0.5697,
+    "reb_per_min": 0.0541,
+    "ast_per_min": 0.09,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4397882": {
-    "date": "2026-12-23",
-    "avg_minutes": 16.95,
-    "pts_per_min": 0.2982,
-    "reb_per_min": 0.3697,
-    "ast_per_min": 0.0714,
+    "date": "2026-12-24",
+    "avg_minutes": 15.26,
+    "pts_per_min": 0.2607,
+    "reb_per_min": 0.3536,
+    "ast_per_min": 0.0857,
     "minutes_cap": null,
     "has_real_stats": true
   },
   "4397251": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 13.3,
     "pts_per_min": 0.3629,
     "reb_per_min": 0.079,
@@ -4068,7 +4068,7 @@
     "has_real_stats": true
   },
   "5107968": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 11.06,
     "pts_per_min": 0.1964,
     "reb_per_min": 0.0553,
@@ -4077,7 +4077,7 @@
     "has_real_stats": true
   },
   "5105809": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 15.69,
     "pts_per_min": 0.3173,
     "reb_per_min": 0.3789,
@@ -4086,7 +4086,7 @@
     "has_real_stats": true
   },
   "4683935": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 11.0,
     "pts_per_min": 0.2727,
     "reb_per_min": 0.1818,
@@ -4095,7 +4095,7 @@
     "has_real_stats": true
   },
   "5105626": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 10.8,
     "pts_per_min": 0.5093,
     "reb_per_min": 0.2315,
@@ -4104,7 +4104,7 @@
     "has_real_stats": true
   },
   "4870564": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 15.0,
     "pts_per_min": 0.2,
     "reb_per_min": 0.3,
@@ -4113,7 +4113,7 @@
     "has_real_stats": true
   },
   "4280245": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "avg_minutes": 15.09,
     "pts_per_min": 0.3732,
     "reb_per_min": 0.0944,
