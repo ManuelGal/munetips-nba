@@ -617,7 +617,7 @@
     "last_out_date": "2026-12-02"
   },
   "adem bona": {
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "last_out_date": "2026-11-22"
   },
   "jaylen brown": {
@@ -649,7 +649,7 @@
     "last_out_date": "2026-12-25"
   },
   "lebron james": {
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "last_out_date": "2026-12-24"
   },
   "caleb love": {
@@ -1214,8 +1214,8 @@
     "last_out_date": "2026-12-25"
   },
   "jonathan kuminga": {
-    "status": "QUESTIONABLE",
-    "last_out_date": "2026-11-18"
+    "status": "OUT",
+    "last_out_date": "2026-12-25"
   },
   "trey lyles": {
     "status": "ACTIVE",
@@ -1750,7 +1750,7 @@
     "last_out_date": "2026-12-22"
   },
   "jordan clarkson": {
-    "status": "OUT",
+    "status": "ACTIVE",
     "last_out_date": "2026-12-25"
   },
   "pacome dadiet": {
@@ -2030,8 +2030,8 @@
     "last_out_date": "2026-12-22"
   },
   "rui hachimura": {
-    "status": "ACTIVE",
-    "last_out_date": "2026-12-18"
+    "status": "OUT",
+    "last_out_date": "2026-12-25"
   },
   "brandon ingram": {
     "status": "ACTIVE",
